@@ -24,9 +24,113 @@
     ],
     "selected": true
   },
-  "fervvac:aaai25-Coreset": {
+  "fervvac:SCIS26-MultimodalDG": {
+    "areas": [
+      "LLM"
+    ],
+    "selected": true
+  },
+  "fervvac:TKDE26-TemporalLogicalRules": {
+    "areas": [
+      "DB"
+    ],
+    "selected": true
+  },
+  "fervvac:aaai26-Coreset": {
     "areas": [
       "DL"
+    ],
+    "selected": true
+  },
+  "fervvac:aaai27-HiddenConfidence": {
+    "areas": [
+      "LLM",
+      "XAI"
+    ],
+    "selected": true
+  },
+  "fervvac:cdc26-BehavioralSystems": {
+    "selected": true
+  },
+  "fervvac:ccec26-CrossLevelTraining": {
+    "selected": true
+  },
+  "fervvac:colm26-LMMixup": {
+    "areas": [
+      "LLM"
+    ],
+    "selected": true
+  },
+  "fervvac:cvpr26-PhysicsFluidSR": {
+    "areas": [
+      "AI4S",
+      "PDE",
+      "DL"
+    ],
+    "selected": true
+  },
+  "fervvac:emnlp26-DocFollow": {
+    "areas": [
+      "LLM"
+    ],
+    "selected": true
+  },
+  "fervvac:emnlp26-RESKILL": {
+    "areas": [
+      "LLM"
+    ],
+    "selected": true
+  },
+  "fervvac:emnlp26findings-CounterfactualSD": {
+    "areas": [
+      "LLM",
+      "DL"
+    ],
+    "selected": true
+  },
+  "fervvac:emnlp26findings-TeachAManToFish": {
+    "areas": [
+      "LLM",
+      "DL"
+    ],
+    "selected": true
+  },
+  "fervvac:kdd26-E2E": {
+    "areas": [
+      "ANN",
+      "High-Dim",
+      "DB"
+    ],
+    "selected": true
+  },
+  "fervvac:neurips26-AlternationDepth": {
+    "areas": [
+      "AI4S",
+      "PDE"
+    ],
+    "selected": true
+  },
+  "fervvac:neurips26-ReformulatingNO": {
+    "areas": [
+      "AI4S",
+      "PDE",
+      "DL"
+    ],
+    "selected": true
+  },
+  "fervvac:sigmod27-ReverseNeighborMerge": {
+    "areas": [
+      "ANN",
+      "DB",
+      "Graph"
+    ],
+    "selected": true
+  },
+  "fervvac:vldb27-HRNN": {
+    "areas": [
+      "ANN",
+      "High-Dim",
+      "DB"
     ],
     "selected": true
   },

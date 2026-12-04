@@ -1,8 +1,10 @@
 {
-  "all_count": 214,
+  "all_count": 230,
   "duplicates": [],
   "inferred_areas": [
+    "fervvac:ccec26-CrossLevelTraining",
     "fervvac:SCIS26-TCADCalibration",
+    "fervvac:cdc26-BehavioralSystems",
     "fervvac:aclf26-DGPO",
     "fervvac:icml26-GaussianParticlePDE",
     "fervvac:TKDE26-GNNDefender",
@@ -194,7 +196,7 @@
     "fervvac:waim01-BibClustering"
   ],
   "missing_local_pdfs": [],
-  "selected_count": 31,
+  "selected_count": 47,
   "sync_duplicates": [
     {
       "dropped_id": "fervvac:dasfaa16-IndexedRkNN",
