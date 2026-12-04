@@ -170,12 +170,13 @@
         "App"
       ],
       "authors": [
+        "Guoming Tang",
         "Wei Wang"
       ],
-      "authors_display": "Wei Wang",
+      "authors_display": "Guoming Tang and Wei Wang",
       "award": null,
       "entry_type": "inproceedings",
-      "fingerprint": "::2026::wang",
+      "fingerprint": "::2026::tang",
       "id": "fervvac:ccec26-CrossLevelTraining",
       "note": null,
       "pdf": null,

@@ -53,7 +53,7 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="app" data-venue="ccec" data-year="2026">
-    <div class="pub-content"><span class="pub-title">本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例</span>, <span class="pub-authors">Wei Wang</span>. <span class="pub-venue">CCEC</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例</span>, <span class="pub-authors">Guoming Tang and Wei Wang</span>. <span class="pub-venue">CCEC</span>, 2026.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Applications">App</span></div>
   </div>
 </li>
