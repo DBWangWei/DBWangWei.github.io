@@ -24,7 +24,7 @@
 ///
 
 /// html | div[style='float: right;width: 65%;']
-I am currently a tenured **Professor** in the [Data Science and Anaytics （数据科学与分析学域）](https://infh.hkust-gz.edu.cn/en/academics/dsa), and the **Associate Dean** of [Information Hub （信息枢纽）](https://hkust-gz.edu.cn/academics/four-hubs/information-hub), [The Hong Kong University of Science and Technology (Guangzhou)](http://hkust-gz.edu.cn), and I am also an affiliated Professor at [HKUST](http://www.ust.hk). Previously, I was a Redbird Visiting Professor in the [Department of Computer Science and Engineering](http://www.cse.ust.hk), [HKUST](http://www.ust.hk), and a **Professor** in the School of Computer Science and Engineering, University of New South Wales, Australia. 
+I am currently a tenured **Professor** in the [Data Science and Anaytics （数据科学与分析学域）](https://infh.hkust-gz.edu.cn/en/academics/dsa), and the **Associate Dean** of [Information Hub （信息枢纽）](https://hkust-gz.edu.cn/academics/four-hubs/information-hub), [The Hong Kong University of Science and Technology (Guangzhou)](http://hkust-gz.edu.cn), and I am also an affiliated Professor at [HKUST](http://www.ust.hk). I hold a joint appointment with the [Division of Emerging Interdisciplinary Areas (EMIA)](https://emia.hkust.edu.hk/) at HKUST. Previously, I was a Redbird Visiting Professor in the [Department of Computer Science and Engineering](http://www.cse.ust.hk), [HKUST](http://www.ust.hk), and a **Professor** in the School of Computer Science and Engineering, University of New South Wales, Australia. 
 
 /// admonition | Contact
 - Email:  `weiwcs AT ust.hk`
