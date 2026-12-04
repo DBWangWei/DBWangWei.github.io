@@ -40,6 +40,7 @@ extra_css:
   - stylesheets/publications.css
   - stylesheets/research-chat.css
   - stylesheets/computational-art.css
+  - stylesheets/llm-agents.css
 
 extra_javascript:
   - javascripts/publication-filters.js
@@ -77,6 +78,7 @@ nav:
     - Current Research: 
       - DB: research/DB.md
       - LLM: research/LLM.md
+      - LLMs and Agents: research/llm-agents.md
       - AI4S: research/AI4S.md
     - Past Research: 
       - Similarity Query Processing: research/simqp.md

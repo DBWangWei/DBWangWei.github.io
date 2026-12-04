@@ -1,0 +1,106 @@
+/* Project page: large language models and agents. Scoped to this page. */
+
+.llm-project .llm-lead {
+  margin: 0 0 1.4rem;
+  max-width: 44rem;
+  color: #2c3e50;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.llm-project .llm-direction {
+  margin: 0 0 1.65rem;
+}
+
+.llm-project .llm-direction + .llm-direction {
+  padding-top: 1.15rem;
+  border-top: 1px solid #e6eef3;
+}
+
+.llm-project h2 {
+  margin: 0 0 0.65rem;
+  color: #2c3e50;
+  font-size: 1.35rem;
+}
+
+.llm-project .llm-schematic {
+  margin: 0 0 0.75rem;
+  padding: 0.4rem 0.45rem 0.25rem;
+  background: #f8fbfd;
+  border: 1px solid #d5e3ee;
+  border-radius: 8px;
+}
+
+.llm-project .llm-schematic svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+}
+
+.llm-project .llm-schematic svg.llm-narrow {
+  display: none;
+}
+
+.llm-project .llm-claim {
+  margin: 0 0 0.45rem;
+  color: #2c3e50;
+  line-height: 1.45;
+}
+
+.llm-project .llm-papers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.llm-project .llm-papers li {
+  margin: 0;
+  padding: 0.55rem 0;
+  border-top: 1px solid #e6eef3;
+  line-height: 1.45;
+}
+
+.llm-project .llm-papers li:first-child {
+  border-top: none;
+  padding-top: 0.15rem;
+}
+
+.llm-project .llm-papers-split li {
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1fr);
+  column-gap: 0.75rem;
+  align-items: baseline;
+}
+
+.llm-project .llm-kind {
+  color: #1f5f8b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.llm-project .llm-papers .pub-link {
+  margin-left: 0.25rem;
+  font-weight: 600;
+}
+
+.llm-project .pub-venue {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .llm-project .llm-papers-split li {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+
+  .llm-project .llm-schematic svg.llm-wide {
+    display: none;
+  }
+
+  .llm-project .llm-schematic svg.llm-narrow {
+    display: block;
+  }
+}
