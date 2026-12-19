@@ -1356,15 +1356,6 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#deployment" class="md-nav__link">
-    <span class="md-ellipsis">
-      Deployment
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
@@ -1486,9 +1477,10 @@
 </ol>
 <h2 id="testing">Testing</h2>
 <p>View the site locally:
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>mkdocs<span class="w"> </span>serve
-<span class="c1"># Visit http://localhost:8000</span>
-</code></pre></div></p>
+```bash
+python3 -m mkdocs serve</p>
+<h1 id="visit-httplocalhost8000">Visit http://localhost:8000</h1>
+<p>```</p>
 <p>Test features:
 1. Click chat button (bottom-right)
 2. Ask: "Show me papers on vector databases"
@@ -1496,11 +1488,11 @@
 4. Check dark mode toggle</p>
 <h2 id="deployment">Deployment</h2>
 <p>Standard MkDocs deployment:
-<div class="highlight"><pre><span></span><code>mkdocs<span class="w"> </span>build
-git<span class="w"> </span>add<span class="w"> </span>.
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;feat: add Phase 1 AI interactive features&quot;</span>
-git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>feature/ai-interactive-homepage
-</code></pre></div></p>
+<code>bash
+mkdocs build
+git add .
+git commit -m "feat: add Phase 1 AI interactive features"
+git push origin feature/ai-interactive-homepage</code></p>
 <p>Then create PR to main branch.</p>
 
 
