@@ -1310,30 +1310,30 @@
 - venue filter chips for page-specific venues
 - <code>data-tags</code>, <code>data-venue</code>, and <code>data-year</code> attributes on rendered publication entries</p>
 <p>Example assertions:</p>
-<div class="highlight"><pre><span></span><code><span class="k">assert</span> <span class="s1">&#39;class=&quot;pub-filters&quot;&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-filter-group=&quot;tags&quot;&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-filter-group=&quot;venues&quot;&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-tags=&quot;ann high-dim&quot;&#39;</span> <span class="ow">in</span> <span class="n">selected_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-venue=&quot;vldb&quot;&#39;</span> <span class="ow">in</span> <span class="n">selected_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-year=&quot;2026&quot;&#39;</span> <span class="ow">in</span> <span class="n">selected_md</span>
-<span class="k">assert</span> <span class="s1">&#39;Clear filters&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-</code></pre></div>
+<p><code>python
+assert 'class="pub-filters"' in all_md
+assert 'data-filter-group="tags"' in all_md
+assert 'data-filter-group="venues"' in all_md
+assert 'data-tags="ann high-dim"' in selected_md
+assert 'data-venue="vldb"' in selected_md
+assert 'data-year="2026"' in selected_md
+assert 'Clear filters' in all_md</code></p>
 <p><strong>Step 2: Run test to verify it fails</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py<span class="w"> </span>-k<span class="w"> </span>filter<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py -k filter -v</code></p>
 <p>Expected: FAIL because the current generator does not emit filter UI or metadata.</p>
 <p><strong>Step 3: Write minimal implementation</strong></p>
 <p>Do not implement everything yet; only add the test first.</p>
 <p><strong>Step 4: Run test to verify it fails in the expected way</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py<span class="w"> </span>-k<span class="w"> </span>filter<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py -k filter -v</code></p>
 <p>Expected: FAIL with missing filter markup or missing <code>data-*</code> attributes.</p>
 <p><strong>Step 5: Commit</strong></p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>tests/publications/test_publications_pipeline.py
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;test: cover publication filter markup&quot;</span>
-</code></pre></div>
+<p><code>bash
+git add tests/publications/test_publications_pipeline.py
+git commit -m "test: cover publication filter markup"</code></p>
 <h3 id="task-2-add-normalization-helpers-and-filter-ui-rendering">Task 2: Add normalization helpers and filter UI rendering</h3>
 <p><strong>Files:</strong>
 - Modify: <code>tools/publications/publications_lib.py</code>
@@ -1344,41 +1344,40 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 - normalized values are lowercase slug-like strings for matching
 - selected page only includes tags/venues actually present on selected records</p>
 <p>Example expectations:</p>
-<div class="highlight"><pre><span></span><code><span class="k">assert</span> <span class="s1">&#39;data-value=&quot;vldb&quot;&#39;</span> <span class="ow">in</span> <span class="n">selected_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-value=&quot;emnlp&quot;&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;ACL Findings&#39;</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">selected_md</span> <span class="ow">or</span> <span class="n">only</span> <span class="n">appears</span> <span class="k">if</span> <span class="n">a</span> <span class="n">selected</span> <span class="n">paper</span> <span class="n">uses</span> <span class="n">it</span>
-</code></pre></div>
+<p><code>python
+assert 'data-value="vldb"' in selected_md
+assert 'data-value="emnlp"' in all_md
+assert 'ACL Findings' not in selected_md or only appears if a selected paper uses it</code></p>
 <p><strong>Step 2: Run test to verify it fails</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py::test_build_publications_generates_cache_report_and_pages<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py::test_build_publications_generates_cache_report_and_pages -v</code></p>
 <p>Expected: FAIL because no normalization helpers or filter toolbar exist.</p>
 <p><strong>Step 3: Write minimal implementation</strong></p>
 <p>In <code>tools/publications/publications_lib.py</code>, add small helpers such as:</p>
-<div class="highlight"><pre><span></span><code><span class="k">def</span> <span class="nf">normalize_filter_value</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
-    <span class="n">value</span> <span class="o">=</span> <span class="n">normalize_whitespace</span><span class="p">(</span><span class="n">value</span><span class="p">)</span><span class="o">.</span><span class="n">casefold</span><span class="p">()</span>
-    <span class="n">value</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;[^a-z0-9]+&quot;</span><span class="p">,</span> <span class="s2">&quot;-&quot;</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">&quot;-&quot;</span><span class="p">)</span>
-    <span class="k">return</span> <span class="n">value</span>
-
-
-<span class="k">def</span> <span class="nf">render_filter_chip</span><span class="p">(</span><span class="n">group</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
-    <span class="n">value</span> <span class="o">=</span> <span class="n">normalize_filter_value</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
-    <span class="k">return</span> <span class="p">(</span>
-        <span class="sa">f</span><span class="s1">&#39;&lt;button type=&quot;button&quot; class=&quot;pub-filter-chip&quot; &#39;</span>
-        <span class="sa">f</span><span class="s1">&#39;data-filter-group=&quot;</span><span class="si">{</span><span class="n">group</span><span class="si">}</span><span class="s1">&quot; data-value=&quot;</span><span class="si">{</span><span class="n">escape</span><span class="p">(</span><span class="n">value</span><span class="p">,</span><span class="w"> </span><span class="n">quote</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="si">}</span><span class="s1">&quot;&gt;&#39;</span>
-        <span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">escape</span><span class="p">(</span><span class="n">label</span><span class="p">)</span><span class="si">}</span><span class="s1">&lt;/button&gt;&#39;</span>
-    <span class="p">)</span>
-</code></pre></div>
+<p>```python
+def normalize_filter_value(value: str) -&gt; str:
+    value = normalize_whitespace(value).casefold()
+    value = re.sub(r"[^a-z0-9]+", "-", value).strip("-")
+    return value</p>
+<p>def render_filter_chip(group: str, label: str) -&gt; str:
+    value = normalize_filter_value(label)
+    return (
+        f'<button type="button" class="pub-filter-chip" '
+        f'data-filter-group="{group}" data-value="{escape(value, quote=True)}">'
+        f'{escape(label)}</button>'
+    )
+```</p>
 <p>Add a helper to collect page-local unique tags and venues and render a top-of-page filter block.</p>
 <p><strong>Step 4: Run test to verify it passes</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py::test_build_publications_generates_cache_report_and_pages<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py::test_build_publications_generates_cache_report_and_pages -v</code></p>
 <p>Expected: PASS for filter toolbar and normalized chip output.</p>
 <p><strong>Step 5: Commit</strong></p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>tools/publications/publications_lib.py<span class="w"> </span>tests/publications/test_publications_pipeline.py
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;feat: render publication filter controls&quot;</span>
-</code></pre></div>
+<p><code>bash
+git add tools/publications/publications_lib.py tests/publications/test_publications_pipeline.py
+git commit -m "feat: render publication filter controls"</code></p>
 <h3 id="task-3-add-entry-metadata-and-inline-filtering-script">Task 3: Add entry metadata and inline filtering script</h3>
 <p><strong>Files:</strong>
 - Modify: <code>tools/publications/publications_lib.py</code>
@@ -1389,26 +1388,26 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 - entry wrapper metadata needed by JS
 - year heading hooks for hide/show logic</p>
 <p>Example assertions:</p>
-<div class="highlight"><pre><span></span><code><span class="k">assert</span> <span class="s1">&#39;data-publication-entry=&quot;true&quot;&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-publication-year=&quot;2026&quot;&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;function applyPublicationFilters()&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-<span class="k">assert</span> <span class="s1">&#39;data-selected-tag&#39;</span> <span class="ow">in</span> <span class="n">all_md</span>
-</code></pre></div>
+<p><code>python
+assert 'data-publication-entry="true"' in all_md
+assert 'data-publication-year="2026"' in all_md
+assert 'function applyPublicationFilters()' in all_md
+assert 'data-selected-tag' in all_md</code></p>
 <p><strong>Step 2: Run test to verify it fails</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py<span class="w"> </span>-k<span class="w"> </span>publications_generates_cache_report_and_pages<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py -k publications_generates_cache_report_and_pages -v</code></p>
 <p>Expected: FAIL because script and metadata are not yet emitted.</p>
 <p><strong>Step 3: Write minimal implementation</strong></p>
 <p>Update <code>render_record</code> so each publication entry includes normalized metadata, for example:</p>
-<div class="highlight"><pre><span></span><code><span class="n">tag_values</span> <span class="o">=</span> <span class="s2">&quot; &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">normalize_filter_value</span><span class="p">(</span><span class="n">area</span><span class="p">)</span> <span class="k">for</span> <span class="n">area</span> <span class="ow">in</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;areas&quot;</span><span class="p">,</span> <span class="p">[]))</span>
-<span class="n">venue_value</span> <span class="o">=</span> <span class="n">normalize_filter_value</span><span class="p">(</span><span class="n">record</span><span class="p">[</span><span class="s2">&quot;venue&quot;</span><span class="p">])</span>
-
-<span class="s1">&#39;&lt;div class=&quot;pub-entry&quot; data-publication-entry=&quot;true&quot; &#39;</span>
- <span class="sa">f</span><span class="s1">&#39;data-tags=&quot;</span><span class="si">{</span><span class="n">escape</span><span class="p">(</span><span class="n">tag_values</span><span class="p">,</span><span class="w"> </span><span class="n">quote</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="si">}</span><span class="s1">&quot; &#39;</span>
- <span class="sa">f</span><span class="s1">&#39;data-venue=&quot;</span><span class="si">{</span><span class="n">escape</span><span class="p">(</span><span class="n">venue_value</span><span class="p">,</span><span class="w"> </span><span class="n">quote</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="si">}</span><span class="s1">&quot; &#39;</span>
- <span class="sa">f</span><span class="s1">&#39;data-year=&quot;</span><span class="si">{</span><span class="n">record</span><span class="p">[</span><span class="s2">&quot;year&quot;</span><span class="p">]</span><span class="si">}</span><span class="s1">&quot;&gt;&#39;</span>
-</code></pre></div>
+<p>```python
+tag_values = " ".join(normalize_filter_value(area) for area in record.get("areas", []))
+venue_value = normalize_filter_value(record["venue"])</p>
+<p>'<div class="pub-entry" data-publication-entry="true" '
+ f'data-tags="{escape(tag_values, quote=True)}" '
+ f'data-venue="{escape(venue_value, quote=True)}" '
+ f'data-year="{record["year"]}">'
+```</p>
 <p>Update year headings so they can be targeted by JavaScript.</p>
 <p>Add a small inline script renderer, for example a helper that returns a <code>&lt;script&gt;</code> block that:
 - stores one selected tag and one selected venue
@@ -1419,28 +1418,28 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 <p>Keep it small and page-local. Do not introduce external JS files unless clearly necessary.</p>
 <p><strong>Step 4: Run test to verify it passes</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py::test_build_publications_generates_cache_report_and_pages<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py::test_build_publications_generates_cache_report_and_pages -v</code></p>
 <p>Expected: PASS with filter script and entry metadata present.</p>
 <p><strong>Step 5: Commit</strong></p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>tools/publications/publications_lib.py<span class="w"> </span>tests/publications/test_publications_pipeline.py
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;feat: add publication page filtering behavior&quot;</span>
-</code></pre></div>
+<p><code>bash
+git add tools/publications/publications_lib.py tests/publications/test_publications_pipeline.py
+git commit -m "feat: add publication page filtering behavior"</code></p>
 <h3 id="task-4-style-the-filter-ui-and-hidden-states">Task 4: Style the filter UI and hidden states</h3>
 <p><strong>Files:</strong>
 - Modify: <code>docs/stylesheets/publications.css</code>
 - Test: <code>tests/publications/test_build_smoke.py</code></p>
 <p><strong>Step 1: Write the failing test</strong></p>
 <p>Add assertions in <code>tests/publications/test_build_smoke.py</code> that the stylesheet contains rules for the new filter UI and hidden states, for example:</p>
-<div class="highlight"><pre><span></span><code><span class="k">assert</span> <span class="s2">&quot;.pub-filters&quot;</span> <span class="ow">in</span> <span class="n">css</span>
-<span class="k">assert</span> <span class="s2">&quot;.pub-filter-chip&quot;</span> <span class="ow">in</span> <span class="n">css</span>
-<span class="k">assert</span> <span class="s2">&quot;.pub-filter-chip.is-active&quot;</span> <span class="ow">in</span> <span class="n">css</span>
-<span class="k">assert</span> <span class="s2">&quot;[hidden]&quot;</span> <span class="ow">in</span> <span class="n">css</span> <span class="ow">or</span> <span class="s2">&quot;.is-hidden&quot;</span> <span class="ow">in</span> <span class="n">css</span>
-</code></pre></div>
+<p><code>python
+assert ".pub-filters" in css
+assert ".pub-filter-chip" in css
+assert ".pub-filter-chip.is-active" in css
+assert "[hidden]" in css or ".is-hidden" in css</code></p>
 <p><strong>Step 2: Run test to verify it fails</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_build_smoke.py<span class="w"> </span>-k<span class="w"> </span>css<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_build_smoke.py -k css -v</code></p>
 <p>Expected: FAIL because the filter classes are not styled yet.</p>
 <p><strong>Step 3: Write minimal implementation</strong></p>
 <p>Extend <code>docs/stylesheets/publications.css</code> with styles for:
@@ -1454,13 +1453,13 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 <p>Keep the visual language close to the current <code>pub-tag</code> styles and ensure responsive wrapping.</p>
 <p><strong>Step 4: Run test to verify it passes</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_build_smoke.py<span class="w"> </span>-k<span class="w"> </span>css<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_build_smoke.py -k css -v</code></p>
 <p>Expected: PASS.</p>
 <p><strong>Step 5: Commit</strong></p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>docs/stylesheets/publications.css<span class="w"> </span>tests/publications/test_build_smoke.py
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;style: add publication filter styles&quot;</span>
-</code></pre></div>
+<p><code>bash
+git add docs/stylesheets/publications.css tests/publications/test_build_smoke.py
+git commit -m "style: add publication filter styles"</code></p>
 <h3 id="task-5-regenerate-pages-and-verify-pipeline-output">Task 5: Regenerate pages and verify pipeline output</h3>
 <p><strong>Files:</strong>
 - Modify (generated): <code>docs/intro/publications.md</code>
@@ -1471,8 +1470,8 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 <p>No new test file needed if existing tests cover generation. Ensure there are assertions that generated pages include filter markup after rebuild.</p>
 <p><strong>Step 2: Run the publication build</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>tools/publications/build_publications.py
-</code></pre></div></p>
+<code>bash
+python3 tools/publications/build_publications.py</code></p>
 <p>Expected before full implementation: generated pages may still be missing parts or not yet reflect final behavior.</p>
 <p><strong>Step 3: Write minimal implementation adjustments if rebuild exposes gaps</strong></p>
 <p>If the generated Markdown structure is awkward for filtering, make the smallest generator changes necessary so the rebuilt pages include:
@@ -1481,13 +1480,13 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 - filter script</p>
 <p><strong>Step 4: Re-run build and verify output</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>tools/publications/build_publications.py
-</code></pre></div></p>
+<code>bash
+python3 tools/publications/build_publications.py</code></p>
 <p>Expected: PASS with regenerated <code>docs/intro/publications.md</code> and <code>docs/intro/publications_selected.md</code> containing filter controls.</p>
 <p><strong>Step 5: Commit</strong></p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>tools/publications/publications_lib.py<span class="w"> </span>docs/intro/publications.md<span class="w"> </span>docs/intro/publications_selected.md
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;build: regenerate publication pages with filters&quot;</span>
-</code></pre></div>
+<p><code>bash
+git add tools/publications/publications_lib.py docs/intro/publications.md docs/intro/publications_selected.md
+git commit -m "build: regenerate publication pages with filters"</code></p>
 <h3 id="task-6-run-focused-tests-and-smoke-build">Task 6: Run focused tests and smoke build</h3>
 <p><strong>Files:</strong>
 - Test: <code>tests/publications/test_publications_pipeline.py</code>
@@ -1495,13 +1494,13 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 - Build: <code>mkdocs.yml</code></p>
 <p><strong>Step 1: Run focused publication tests</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py<span class="w"> </span>tests/publications/test_build_smoke.py<span class="w"> </span>-v
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py tests/publications/test_build_smoke.py -v</code></p>
 <p>Expected: PASS.</p>
 <p><strong>Step 2: Run MkDocs build smoke test</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>mkdocs<span class="w"> </span>build
-</code></pre></div></p>
+<code>bash
+mkdocs build</code></p>
 <p>Expected: PASS and regenerated site output without template or markdown errors.</p>
 <p><strong>Step 3: Fix only failures uncovered by verification</strong></p>
 <p>If tests or build fail, make the smallest corrections in:
@@ -1510,13 +1509,13 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 - tests only if expectations were wrong</p>
 <p><strong>Step 4: Re-run verification</strong></p>
 <p>Run:
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>tests/publications/test_publications_pipeline.py<span class="w"> </span>tests/publications/test_build_smoke.py<span class="w"> </span>-v<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>mkdocs<span class="w"> </span>build
-</code></pre></div></p>
+<code>bash
+pytest tests/publications/test_publications_pipeline.py tests/publications/test_build_smoke.py -v &amp;&amp; mkdocs build</code></p>
 <p>Expected: PASS.</p>
 <p><strong>Step 5: Commit</strong></p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>tools/publications/publications_lib.py<span class="w"> </span>docs/stylesheets/publications.css<span class="w"> </span>tests/publications/test_publications_pipeline.py<span class="w"> </span>tests/publications/test_build_smoke.py<span class="w"> </span>docs/intro/publications.md<span class="w"> </span>docs/intro/publications_selected.md<span class="w"> </span>site
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;feat: add publication tag and venue filters&quot;</span>
-</code></pre></div>
+<p><code>bash
+git add tools/publications/publications_lib.py docs/stylesheets/publications.css tests/publications/test_publications_pipeline.py tests/publications/test_build_smoke.py docs/intro/publications.md docs/intro/publications_selected.md site
+git commit -m "feat: add publication tag and venue filters"</code></p>
 
 
 

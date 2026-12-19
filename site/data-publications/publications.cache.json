@@ -2,6 +2,86 @@
   "records": [
     {
       "areas": [
+        "LLM"
+      ],
+      "authors": [
+        "Shuai Wang",
+        "Hao Cheng",
+        "Yanji He",
+        "Xinlei He",
+        "Wei Wang",
+        "Jiaheng Wei"
+      ],
+      "authors_display": "Shuai Wang, Hao Cheng, Yanji He, Xinlei He, Wei Wang, and Jiaheng Wei",
+      "award": null,
+      "entry_type": "inproceedings",
+      "fingerprint": "cope co evolving policy and experience via context distillation for open ended generation::2027::wang",
+      "id": "wang2027cope",
+      "note": "Accepted at ICLR 2027",
+      "pdf": null,
+      "provenance": {
+        "areas": "manual",
+        "pdf": "missing",
+        "selected": "manual",
+        "url": "bib"
+      },
+      "selected": true,
+      "sort_key": [
+        2027,
+        "cope co evolving policy and experience via context distillation for open ended generation",
+        "wang2027cope"
+      ],
+      "source": "merged.bib",
+      "tags": [
+        "LLM"
+      ],
+      "title": "CoPE: Co-Evolving Policy and Experience via Context Distillation for Open-Ended Generation",
+      "url": "https://openreview.net/forum?id=M752QnEbXC",
+      "venue": "ICLR",
+      "year": 2027
+    },
+    {
+      "areas": [
+        "DL"
+      ],
+      "authors": [
+        "Hua Xu",
+        "Dongxin Li",
+        "Gwen Yidou-Weng",
+        "Guy Van den Broeck",
+        "Wei Wang",
+        "Anji Liu"
+      ],
+      "authors_display": "Hua Xu, Dongxin Li, Gwen Yidou-Weng, Guy Van den Broeck, Wei Wang, and Anji Liu",
+      "award": null,
+      "entry_type": "inproceedings",
+      "fingerprint": "grab a coffee future aware guidance for discrete diffusion with compiled objectives::2027::xu",
+      "id": "xu2027coffee",
+      "note": "Accepted at ICLR 2027",
+      "pdf": null,
+      "provenance": {
+        "areas": "manual",
+        "pdf": "missing",
+        "selected": "manual",
+        "url": "bib"
+      },
+      "selected": true,
+      "sort_key": [
+        2027,
+        "grab a coffee future aware guidance for discrete diffusion with compiled objectives",
+        "xu2027coffee"
+      ],
+      "source": "merged.bib",
+      "tags": [
+        "DL"
+      ],
+      "title": "Grab a Coffee: Future-Aware Guidance for Discrete Diffusion with Compiled Objectives",
+      "url": "https://openreview.net/forum?id=wG5BACjg5I",
+      "venue": "ICLR",
+      "year": 2027
+    },
+    {
+      "areas": [
         "LLM",
         "XAI"
       ],
@@ -123,6 +203,49 @@
       "title": "Reverse Neighbor Sliding and Order Selection for Efficient Multi-Proximity Graph Merging",
       "url": null,
       "venue": "SIGMOD",
+      "year": 2027
+    },
+    {
+      "areas": [
+        "LLM"
+      ],
+      "authors": [
+        "Yanji He",
+        "Mengyao Zhao",
+        "Tao Zhong",
+        "Hansi Yang",
+        "Jiayuan Zhang",
+        "Siyang Liu",
+        "Weifeng Sun",
+        "Long Zhang",
+        "Wei Wang"
+      ],
+      "authors_display": "Yanji He, Mengyao Zhao, Tao Zhong, Hansi Yang, Jiayuan Zhang, Siyang Liu, Weifeng Sun, Long Zhang, and Wei Wang",
+      "award": null,
+      "entry_type": "inproceedings",
+      "fingerprint": "training beyond reach recursive self improvement with verifiable circuit tasks::2027::he",
+      "id": "he2027beyond",
+      "note": "Accepted at ICLR 2027",
+      "pdf": null,
+      "provenance": {
+        "areas": "manual",
+        "pdf": "missing",
+        "selected": "manual",
+        "url": "bib"
+      },
+      "selected": true,
+      "sort_key": [
+        2027,
+        "training beyond reach recursive self improvement with verifiable circuit tasks",
+        "he2027beyond"
+      ],
+      "source": "merged.bib",
+      "tags": [
+        "LLM"
+      ],
+      "title": "Training Beyond Reach: Recursive Self-Improvement with Verifiable Circuit Tasks",
+      "url": "https://openreview.net/forum?id=m9BaD4FirT",
+      "venue": "ICLR",
       "year": 2027
     },
     {
@@ -9051,8 +9174,8 @@
     }
   ],
   "summary": {
-    "all_count": 230,
-    "selected_count": 47,
+    "all_count": 233,
+    "selected_count": 50,
     "year_range": [
       2001,
       2027

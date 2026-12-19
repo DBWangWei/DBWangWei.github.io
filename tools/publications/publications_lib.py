@@ -58,6 +58,7 @@ CANONICAL_VENUES = {
     "IEEE Trans. Netw. Sci. Eng.": "IEEE Transactions on Network Science and Engineering",
     "IEEE Transactions on Data and Knowledge Engineering": "IEEE Transactions on Knowledge and Data Engineering",
     "Information Systems (IS)": "Information Systems",
+    "International Conference on Learning Representations (ICLR)": "ICLR",
     "JCST": "Journal of Computer Science and Technology",
     "JIIS": "Journal of Intelligent Information Systems",
     "Proceedings of the 13th Italian Symposium on Advanced Database Systems (SEBD 2005)": "SEBD",

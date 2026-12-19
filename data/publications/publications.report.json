@@ -1,5 +1,5 @@
 {
-  "all_count": 230,
+  "all_count": 233,
   "duplicates": [],
   "inferred_areas": [
     "fervvac:ccec26-CrossLevelTraining",
@@ -196,13 +196,6 @@
     "fervvac:waim01-BibClustering"
   ],
   "missing_local_pdfs": [],
-  "selected_count": 47,
-  "sync_duplicates": [
-    {
-      "dropped_id": "fervvac:dasfaa16-IndexedRkNN",
-      "fingerprint": "pre computed region guardian sets based reverse knn queries::2016::song",
-      "kept_id": "fervvac:dse16-IndexedRkNN",
-      "reason": "existing_fingerprint"
-    }
-  ]
+  "selected_count": 50,
+  "sync_duplicates": []
 }
