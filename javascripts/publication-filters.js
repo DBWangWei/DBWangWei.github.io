@@ -1,6 +1,5 @@
 function applyPublicationFilters(root) {
-  const filterRoot = root && typeof root.querySelectorAll === 'function' ? root : document;
-  filterRoot.querySelectorAll('.pub-filters').forEach(function(filters) {
+  (root || document).querySelectorAll('.pub-filters').forEach(function(filters) {
     const scope = filters.closest('article') || document;
     const selectedTag = filters.dataset.selectedTag || '';
     const selectedVenue = filters.dataset.selectedVenue || '';
@@ -34,8 +33,7 @@ function applyPublicationFilters(root) {
 }
 
 function initializePublicationFilters(root) {
-  const filterRoot = root && typeof root.querySelectorAll === 'function' ? root : document;
-  filterRoot.querySelectorAll('.pub-filters').forEach(function(filters) {
+  (root || document).querySelectorAll('.pub-filters').forEach(function(filters) {
     if (filters.dataset.pubFiltersInitialized === 'true') {
       return;
     }
@@ -65,9 +63,7 @@ function initializePublicationFilters(root) {
   applyPublicationFilters(root);
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-  initializePublicationFilters(document);
-});
+document.addEventListener('DOMContentLoaded', initializePublicationFilters);
 if (typeof document$ !== 'undefined' && document$ && typeof document$.subscribe === 'function') {
   document$.subscribe(initializePublicationFilters);
 }
