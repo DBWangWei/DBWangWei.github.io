@@ -3,7 +3,7 @@
     "areas": [
       "AI4S"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:SCIS26-MultimodalDG": {
     "areas": [
@@ -34,7 +34,7 @@
       "DL",
       "App"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:aaai26-Coreset": {
     "areas": [
@@ -50,22 +50,22 @@
     "selected": true
   },
   "fervvac:aclf26-DGPO": {
-    "selected": true
+    "selected": false
   },
   "fervvac:aclf26-IDEA": {
-    "selected": true
+    "selected": false
   },
   "fervvac:ccec26-CrossLevelTraining": {
-    "selected": true
+    "selected": false
   },
   "fervvac:cdc26-BehavioralSystems": {
-    "selected": true
+    "selected": false
   },
   "fervvac:coling25-NESAlign": {
     "areas": [
       "LLM"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:colm26-LMMixup": {
     "areas": [
@@ -81,11 +81,14 @@
     ],
     "selected": true
   },
+  "fervvac:dbkda09-SnippetClustering": {
+    "selected": true
+  },
   "fervvac:ecai25-RobustAdvTraining": {
     "areas": [
       "AdvML"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:emnlp25-DetoxifyLLM": {
     "areas": [
@@ -97,13 +100,13 @@
     "areas": [
       "DB"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:emnlp25findings-InverseData4FT": {
     "areas": [
       "LLM"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:emnlp26-DocFollow": {
     "areas": [
@@ -122,13 +125,16 @@
       "LLM",
       "DL"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:emnlp26findings-TeachAManToFish": {
     "areas": [
       "LLM",
       "DL"
     ],
+    "selected": false
+  },
+  "fervvac:icassp23-WS-LM": {
     "selected": true
   },
   "fervvac:icassp25-ChatCAD": {
@@ -136,7 +142,7 @@
       "LLM",
       "App"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:icde24-constrainedSPD": {
     "areas": [
@@ -176,7 +182,7 @@
       "DL",
       "App"
     ],
-    "selected": true
+    "selected": false
   },
   "fervvac:icml25-MetricEmbedding": {
     "areas": [
@@ -188,6 +194,9 @@
     "selected": true
   },
   "fervvac:icml26-UAClarification": {
+    "selected": true
+  },
+  "fervvac:icmr21-whitebox": {
     "selected": true
   },
   "fervvac:kdd25-MultiGraphNO": {
@@ -246,6 +255,9 @@
     ],
     "selected": true
   },
+  "fervvac:sigcomm22-NAssim": {
+    "selected": true
+  },
   "fervvac:sigmod27-ReverseNeighborMerge": {
     "areas": [
       "ANN",
@@ -284,21 +296,21 @@
     "areas": [
       "LLM"
     ],
-    "selected": true,
-    "note": "Accepted at ICLR 2027"
+    "note": "Accepted at ICLR 2027",
+    "selected": true
   },
   "wang2027cope": {
     "areas": [
       "LLM"
     ],
-    "selected": true,
-    "note": "Accepted at ICLR 2027"
+    "note": "Accepted at ICLR 2027",
+    "selected": true
   },
   "xu2027coffee": {
     "areas": [
       "DL"
     ],
-    "selected": true,
-    "note": "Accepted at ICLR 2027"
+    "note": "Accepted at ICLR 2027",
+    "selected": true
   }
 }

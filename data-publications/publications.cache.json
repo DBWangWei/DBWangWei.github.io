@@ -309,7 +309,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2026,
         "",
@@ -400,7 +400,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2026,
         "behavioral systems theory meets machine learning control aware learning of the intrinsic behavior from big data",
@@ -442,7 +442,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2026,
         "counterfactual self distillation a distribution shaping framework for entity fact unlearning in large language models",
@@ -484,7 +484,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2026,
         "dgpo beyond pairwise preferences with directional consistent groupwise optimization",
@@ -807,7 +807,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2026,
         "idea an interpretable and editable decision making framework for llms via verbal to numeric calibration",
@@ -1144,7 +1144,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2026,
         "teach a man to fish self adaptive reinforced distillation for in context reasoning based reranker",
@@ -1309,7 +1309,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "chatcad an mllm guided framework for zero shot cad drawing restoration",
@@ -1393,7 +1393,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "dialogueagents a hybrid agent based speech synthesis framework for multi party dialogue",
@@ -1722,7 +1722,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "mra fd driver fatigue detection via deep convolutional modeling with local and global features",
@@ -1762,7 +1762,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "parameter estimation of structural dynamics with neural operators enabled surrogate modeling",
@@ -1799,7 +1799,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "puer boosting few shot positive unlabeled entity resolution with reinforcement learning",
@@ -1837,7 +1837,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "robustness feature adapter for efficient adversarial training",
@@ -1917,7 +1917,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "when evolution strategy meets language models tuning",
@@ -1957,7 +1957,7 @@
         "selected": "manual",
         "url": "missing"
       },
-      "selected": true,
+      "selected": false,
       "sort_key": [
         2025,
         "when inverse data outperforms exploring the pitfalls of mixed data in multi stage fine tuning",
@@ -2528,10 +2528,10 @@
       "provenance": {
         "areas": "inferred",
         "pdf": "missing",
-        "selected": "default",
+        "selected": "manual",
         "url": "missing"
       },
-      "selected": false,
+      "selected": true,
       "sort_key": [
         2023,
         "weighted sampling for masked language modeling",
@@ -2931,10 +2931,10 @@
       "provenance": {
         "areas": "inferred",
         "pdf": "missing",
-        "selected": "default",
+        "selected": "manual",
         "url": "missing"
       },
-      "selected": false,
+      "selected": true,
       "sort_key": [
         2022,
         "software defined network assimilation bridging the last mile towards centralized network configuration management with nassim",
@@ -3049,10 +3049,10 @@
       "provenance": {
         "areas": "inferred",
         "pdf": "missing",
-        "selected": "default",
+        "selected": "manual",
         "url": "missing"
       },
-      "selected": false,
+      "selected": true,
       "sort_key": [
         2021,
         "a smart adversarial attack on deep hashing based image retrieval",
@@ -7516,10 +7516,10 @@
       "provenance": {
         "areas": "inferred",
         "pdf": "missing",
-        "selected": "default",
+        "selected": "manual",
         "url": "missing"
       },
-      "selected": false,
+      "selected": true,
       "sort_key": [
         2009,
         "effective snippet clustering with domain knowledge",
@@ -9175,7 +9175,7 @@
   ],
   "summary": {
     "all_count": 233,
-    "selected_count": 50,
+    "selected_count": 40,
     "year_range": [
       2001,
       2027
