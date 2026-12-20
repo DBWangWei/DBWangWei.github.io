@@ -5,14 +5,20 @@ tags:
 
 # Selected Publications
 
+<div class="selected-publications-intro">
+<p>This page highlights award-winning papers and recent work from leading conferences and journals.</p>
+<p>For papers from 2025 onward, recent selections are limited to main-track work in AAAI, ACM Multimedia, ACL, COLM, CVPR, EMNLP, ICDE, ICLR, ICML, IEEE TKDE, KDD, NeurIPS, SIGMOD, Science China Information Sciences, and VLDB. Award-winning papers remain included as a separate distinction.</p>
+<p>Use the tags to browse by research area, venue, or distinction.</p>
+</div>
+
 <div class="pub-filters" data-selected-tag="" data-selected-venue="">
   <div class="pub-filter-group" data-filter-group="tags">
     <span class="pub-filter-label">Tags</span>
-    <div class="pub-filter-options"><button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="llm">LLM</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="dl">DL</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="xai">XAI</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="ann">ANN</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="high-dim">High-Dim</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="db">DB</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="vldb">VLDB</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="graph">Graph</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="app">App</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="ai4s">AI4S</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="theory">Theory</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="pde">PDE</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="advml">AdvML</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="best-vision-paper">Best Vision Paper</button></div>
+    <div class="pub-filter-options"><button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="llm">LLM</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="dl">DL</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="xai">XAI</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="ann">ANN</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="high-dim">High-Dim</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="db">DB</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="vldb">VLDB</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="graph">Graph</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="ai4s">AI4S</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="pde">PDE</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="app">App</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="theory">Theory</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="best-vision-paper">Best Vision Paper</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="top-3-paper">Top 3% Paper</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="best-paper">Best Paper</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="advml">AdvML</button></div>
   </div>
   <div class="pub-filter-group" data-filter-group="venues">
     <span class="pub-filter-label">Venues</span>
-    <div class="pub-filter-options"><button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="iclr">ICLR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="aaai">AAAI</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="vldb">VLDB</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="sigmod">SIGMOD</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="science-china-information-sciences">Science China Information Sciences</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="ccec">CCEC</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="cdc">CDC</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="emnlp-findings">EMNLP Findings</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acl-findings">ACL Findings</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="emnlp">EMNLP</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="kdd">KDD</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="ieee-transactions-on-knowledge-and-data-engineering">IEEE Transactions on Knowledge and Data Engineering</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icml">ICML</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="colm">COLM</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="cvpr">CVPR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icde">ICDE</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="neurips">NeurIPS</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icassp">ICASSP</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icme">ICME</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acm-multimedia">ACM Multimedia</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="ieee-transactions-on-vehicular-technology">IEEE Transactions on Vehicular Technology</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="mechanical-systems-and-signal-processing">Mechanical Systems and Signal Processing</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="ecai">ECAI</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="coling">COLING</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acm-sigspatial">ACM SIGSPATIAL</button></div>
+    <div class="pub-filter-options"><button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="iclr">ICLR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="aaai">AAAI</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="vldb">VLDB</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="sigmod">SIGMOD</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="science-china-information-sciences">Science China Information Sciences</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="emnlp">EMNLP</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="kdd">KDD</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="ieee-transactions-on-knowledge-and-data-engineering">IEEE Transactions on Knowledge and Data Engineering</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icml">ICML</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="colm">COLM</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="cvpr">CVPR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icde">ICDE</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="neurips">NeurIPS</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acm-multimedia">ACM Multimedia</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acm-sigspatial">ACM SIGSPATIAL</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icassp">ICASSP</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="sigcomm">SIGCOMM</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icmr">ICMR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="dbkda">DBKDA</button></div>
   </div>
   <button type="button" class="pub-filter-clear">Clear filters</button>
 </div>
@@ -73,37 +79,9 @@ tags:
 </li>
 
 <li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="app" data-venue="ccec" data-year="2026">
-    <div class="pub-content"><span class="pub-title">本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例</span>, <span class="pub-authors">Guoming Tang and Wei Wang</span>. <span class="pub-venue">CCEC</span>, 2026.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Applications">App</span></div>
-  </div>
-</li>
-
-<li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s xai" data-venue="science-china-information-sciences" data-year="2026">
     <div class="pub-content"><span class="pub-title">Automatic TCAD Calibration Based on Bayesian Optimization for SiC MOSFET</span>, <span class="pub-authors">Mengyao Zhao, Yanji He, Zhenya Wang, Yong Gu, Tianchun Nie, Yu Huang, Runhua Huang, Song Bai, Haining Shi, Wei Wang, Jiaxing Wei, Sheng Li, Yongjia Li, Jie Ma, Siyang Liu, Long Zhang, and Weifeng Sun</span>. <span class="pub-venue">Science China Information Sciences</span>, 2026.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Explainable AI">XAI</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="theory" data-venue="cdc" data-year="2026">
-    <div class="pub-content"><span class="pub-title">Behavioral Systems Theory Meets Machine Learning: Control-Aware Learning of the Intrinsic Behavior from Big Data</span>, <span class="pub-authors">Yitao Yan, Yu Tong, Jie Bao, and Wei Wang</span>. <span class="pub-venue">CDC</span>, 2026.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Theory">Theory</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="llm dl" data-venue="emnlp-findings" data-year="2026">
-    <div class="pub-content"><span class="pub-title">Counterfactual Self-Distillation: A Distribution-Shaping Framework for Entity-Fact Unlearning in Large Language Models</span>, <span class="pub-authors">Ying Zhao, Yihui Zhang, Mengyi Deng, Xin Li, Yuan Tian, Wei Wang, and Yi Chang</span>. <span class="pub-venue">EMNLP Findings</span>, 2026.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span> <span class="pub-tag" data-tooltip="Deep Learning">DL</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="acl-findings" data-year="2026">
-    <div class="pub-content"><span class="pub-title">DGPO: Beyond Pairwise Preferences with Directional Consistent Groupwise Optimization</span>, <span class="pub-authors">Mengyi Deng, Zhiwei Li, Xin Li, Tingyu Zhu, Yulan Yuan, Zhijiang Guo, and Wei Wang</span>. <span class="pub-venue">ACL Findings</span>, 2026.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
   </div>
 </li>
 
@@ -157,13 +135,6 @@ tags:
 </li>
 
 <li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="xai" data-venue="acl-findings" data-year="2026">
-    <div class="pub-content"><span class="pub-title">IDEA: An Interpretable and Editable Decision-Making Framework for LLMs via Verbal-to-Numeric Calibration</span>, <span class="pub-authors">Yanji He, Yuxin Jiang, Yiwen Wu, Bo Huang, Jiaheng Wei, and Wei Wang</span>. <span class="pub-venue">ACL Findings</span>, 2026.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Explainable AI">XAI</span></div>
-  </div>
-</li>
-
-<li>
   <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="colm" data-year="2026">
     <div class="pub-content"><span class="pub-title">LM-mixup: Text Data Augmentation via Language Model based Mixup</span>, <span class="pub-authors">Zhijie Deng, Zhouan Shen, Ling Li, Yao Zhou, Zhaowei Zhu, Yanji He, Wei Wang, and Jiaheng Wei</span>. <span class="pub-venue">COLM</span>, 2026.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
@@ -213,13 +184,6 @@ tags:
 </li>
 
 <li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="llm dl" data-venue="emnlp-findings" data-year="2026">
-    <div class="pub-content"><span class="pub-title">Teach a Man to Fish: Self-Adaptive Reinforced Distillation for In-Context Reasoning-based Reranker</span>, <span class="pub-authors">Wenwei Wu, Youhang Li, Mingyang Chen, Jie Yang, Xiaofeng Gu, Duyi Pan, Yiwen Wu, Kaichen Zhang, Wei Wang, and Zixuan Yuan</span>. <span class="pub-venue">EMNLP Findings</span>, 2026.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span> <span class="pub-tag" data-tooltip="Deep Learning">DL</span></div>
-  </div>
-</li>
-
-<li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s pde" data-venue="neurips" data-year="2026">
     <div class="pub-content"><span class="pub-title">The Alternation Depth Principle for Neural Operator Design</span>, <span class="pub-authors">Haoze Song, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">NeurIPS</span>, 2026.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Partial Differential Equations">PDE</span></div>
@@ -243,23 +207,9 @@ tags:
 </li>
 
 <li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="llm app" data-venue="icassp" data-year="2025">
-    <div class="pub-content"><span class="pub-title">ChatCAD: An MLLM-Guided Framework for Zero-shot CAD Drawing Restoration</span>, <span class="pub-authors">Jing Tang, Hongru Xiao, Xiang Li, Wei Wang, and Zeyu Gong</span>. <span class="pub-venue">ICASSP</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span> <span class="pub-tag" data-tooltip="Applications">App</span></div>
-  </div>
-</li>
-
-<li>
   <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="emnlp" data-year="2025">
     <div class="pub-content"><span class="pub-title">Detoxifying Large Language Models via the Diversity of Toxic Samples</span>, <span class="pub-authors">Ying Zhao, Yuanzhao Guo, Xuemeng Weng, Yuan Tian, Wei Wang, and Yi Chang</span>. <span class="pub-venue">EMNLP</span>, 2025.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="dl app" data-venue="icme" data-year="2025">
-    <div class="pub-content"><span class="pub-title">DialogueAgents: A Hybrid Agent-Based Speech Synthesis Framework for Multi-Party Dialogue</span>, <span class="pub-authors">Xiang li, Duyi Pan, Hongru Xiao, Jiale Han, Jing Tang, Jiabao Ma, Wei Wang, and Bo Cheng</span>. <span class="pub-venue">ICME</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Deep Learning">DL</span> <span class="pub-tag" data-tooltip="Applications">App</span></div>
   </div>
 </li>
 
@@ -313,51 +263,9 @@ tags:
 </li>
 
 <li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="dl app" data-venue="ieee-transactions-on-vehicular-technology" data-year="2025">
-    <div class="pub-content"><span class="pub-title">MRA-FD: Driver Fatigue Detection via Deep Convolutional Modeling with Local and Global Features</span>, <span class="pub-authors">Xiaobo Zhang, Hailong Zheng, Qianjun Zhang, Hao Wang, and Wei Wang</span>. <span class="pub-venue">IEEE Transactions on Vehicular Technology</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Deep Learning">DL</span> <span class="pub-tag" data-tooltip="Applications">App</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="ai4s" data-venue="mechanical-systems-and-signal-processing" data-year="2025">
-    <div class="pub-content"><span class="pub-title">Parameter estimation of structural dynamics with neural operators enabled surrogate modeling</span>, <span class="pub-authors">Zhilu Lai, Mingyuan Zhou, Haoze Song, Wenjing Ye, and Wei Wang</span>. <span class="pub-venue">Mechanical Systems and Signal Processing</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="db" data-venue="emnlp-findings" data-year="2025">
-    <div class="pub-content"><span class="pub-title">PUER: Boosting Few-shot Positive-Unlabeled Entity Resolution with Reinforcement Learning</span>, <span class="pub-authors">Yaoshu Wang, Mengyi Yan, and Wei Wang</span>. <span class="pub-venue">EMNLP Findings</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Database Systems">DB</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="advml" data-venue="ecai" data-year="2025">
-    <div class="pub-content"><span class="pub-title">Robustness Feature Adapter for Efficient Adversarial Training</span>, <span class="pub-authors">Quanwei Wu, Jun Guo, Wei Wang, and Yi Wang</span>. <span class="pub-venue">ECAI</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Adversarial ML">AdvML</span></div>
-  </div>
-</li>
-
-<li>
   <div class="pub-entry" data-publication-entry="true" data-tags="graph" data-venue="ieee-transactions-on-knowledge-and-data-engineering" data-year="2025">
     <div class="pub-content"><span class="pub-title">Structural Clustering for Bipartite Graphs</span>, <span class="pub-authors">Mingyu Yang, Wentao Li, Wei Wang, Wen Dong, Min Gao, and Lu Qin</span>. <span class="pub-venue">IEEE Transactions on Knowledge and Data Engineering</span>, 2025.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Graph">Graph</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="coling" data-year="2025">
-    <div class="pub-content"><span class="pub-title">When Evolution Strategy Meets Language Models Tuning</span>, <span class="pub-authors">Bo Huang, Yuxin Jiang, Mingyang Chen, Yi Wang, Hongyang Chen, and Wei Wang</span>. <span class="pub-venue">COLING</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
-  </div>
-</li>
-
-<li>
-  <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="emnlp-findings" data-year="2025">
-    <div class="pub-content"><span class="pub-title">When Inverse Data Outperforms: Exploring the Pitfalls of Mixed Data in Multi-Stage Fine-Tuning</span>, <span class="pub-authors">Mengyi Deng, Xin Li, Tingyu Zhu, Zhicheng Yang, Zhijiang Guo, and Wei Wang</span>. <span class="pub-venue">EMNLP Findings</span>, 2025.</div>
-    <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
   </div>
 </li>
 
@@ -374,6 +282,42 @@ tags:
   <div class="pub-entry" data-publication-entry="true" data-tags="db graph" data-venue="icde" data-year="2024">
     <div class="pub-content"><span class="pub-title">Querying Numeric-Constrained Shortest Distances on Road Networks</span>, <span class="pub-authors">Mingyu Yang, Wentao Li, Wei Wang, Dong Wen, and Lu Qin</span>. <span class="pub-venue">ICDE</span>, 2024.</div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Database Systems">DB</span> <span class="pub-tag" data-tooltip="Graph">Graph</span></div>
+  </div>
+</li>
+
+<h2 class="year-separator" data-publication-year="2023">2023</h2>
+
+<li>
+  <div class="pub-entry" data-publication-entry="true" data-tags="app top-3-paper" data-venue="icassp" data-year="2023">
+    <div class="pub-content"><span class="pub-title">Weighted Sampling For Masked Language Modeling</span>, <span class="pub-authors">Linhan Zhang, Qian Chen, Wen Wang, Chong Deng, Xin Cao, Kongzhang Hao, Yuxin Jiang, and Wei Wang</span>. <span class="pub-venue">ICASSP</span>, 2023. <div class="pub-comment">Top 3% Paper</div></div>
+    <div class="pub-tags"><span class="pub-tag" data-tooltip="Applications">App</span> <span class="pub-tag" data-tooltip="Top 3% Paper">Top 3% Paper</span></div>
+  </div>
+</li>
+
+<h2 class="year-separator" data-publication-year="2022">2022</h2>
+
+<li>
+  <div class="pub-entry" data-publication-entry="true" data-tags="app best-paper" data-venue="sigcomm" data-year="2022">
+    <div class="pub-content"><span class="pub-title">Software-defined Network Assimilation: Bridging the Last Mile Towards Centralized Network Configuration Management with NAssim</span>, <span class="pub-authors">Huangxun Chen, Yukai Miao, Li Chen, Haifeng Sun, Hong Xu, Libin Liu, Gong Zhang, and Wei Wang</span>. <span class="pub-venue">SIGCOMM</span>, 2022. <div class="pub-comment">Best Paper</div></div>
+    <div class="pub-tags"><span class="pub-tag" data-tooltip="Applications">App</span> <span class="pub-tag" data-tooltip="Best Paper">Best Paper</span></div>
+  </div>
+</li>
+
+<h2 class="year-separator" data-publication-year="2021">2021</h2>
+
+<li>
+  <div class="pub-entry" data-publication-entry="true" data-tags="advml best-paper" data-venue="icmr" data-year="2021">
+    <div class="pub-content"><span class="pub-title">A Smart Adversarial Attack on Deep Hashing Based Image Retrieval</span>, <span class="pub-authors">Junda Lu, Mingyang Chen, Yifang Sun, Wei Wang, Yi Wang, and Xiaochun Yang</span>. <span class="pub-venue">ICMR</span>, 2021. <div class="pub-comment">Best Paper</div></div>
+    <div class="pub-tags"><span class="pub-tag" data-tooltip="Adversarial ML">AdvML</span> <span class="pub-tag" data-tooltip="Best Paper">Best Paper</span></div>
+  </div>
+</li>
+
+<h2 class="year-separator" data-publication-year="2009">2009</h2>
+
+<li>
+  <div class="pub-entry" data-publication-entry="true" data-tags="app best-paper" data-venue="dbkda" data-year="2009">
+    <div class="pub-content"><span class="pub-title">Effective Snippet Clustering with Domain Knowledge</span>, <span class="pub-authors">Sunanda Patro and Wei Wang</span>. <span class="pub-venue">DBKDA</span>, 2009. <div class="pub-comment">Best Paper</div></div>
+    <div class="pub-tags"><span class="pub-tag" data-tooltip="Applications">App</span> <span class="pub-tag" data-tooltip="Best Paper">Best Paper</span></div>
   </div>
 </li>
 

@@ -3,13 +3,15 @@ tags:
   - teaching
 ---
 
-# Current Teaching
+# Teaching
+
+This page is a record of courses taught and course leadership. It is separate from the [AI for Education research page](../research/AI4Edu.md).
 
 - [**DSAA1001 Module2 25Spring**: Introduction to Data Science and Analytics](../DSAA1001/index.md)
 - [**DSAA2043 L01 25Spring**: Design and Analysis of Algorithms](../DSAA2043/index.md)
 
 
-# Past Teaching
+## Courses taught
 
 I taught 
 
@@ -20,6 +22,8 @@ I taught
 - DSAA5012: Advanced Database Management for Data Science
 - DSAA6000A: Topics in Similarity Query Processing
 - DSAA6000F: Topics in Advanced Databases
+
+## Course leadership at UNSW
 
 I was the LiC of the following courses at UNSW:
 

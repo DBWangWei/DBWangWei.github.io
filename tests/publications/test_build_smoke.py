@@ -54,7 +54,7 @@ def test_repo_publication_pages_build_from_repo_data(tmp_path):
     assert all_md.count('<div class="pub-entry" data-publication-entry="true"') == cache["summary"]["all_count"]
 
 
-def test_repo_all_2026_publications_are_selected(tmp_path):
+def test_repo_recent_selected_publications_use_leading_venues(tmp_path):
     cache_path = tmp_path / "publications.cache.json"
     report_path = tmp_path / "publications.report.json"
 
@@ -71,9 +71,26 @@ def test_repo_all_2026_publications_are_selected(tmp_path):
     )
 
     records = json.loads(cache_path.read_text(encoding="utf-8"))["records"]
-    records_2026 = [record for record in records if record["year"] == 2026]
-    assert records_2026
-    assert all(record["selected"] for record in records_2026)
+    recent_selected = [record for record in records if record["selected"] and record["year"] >= 2025]
+    assert recent_selected
+    leading_venues = {
+        "AAAI",
+        "ACM Multimedia",
+        "ACL",
+        "COLM",
+        "CVPR",
+        "EMNLP",
+        "ICDE",
+        "ICLR",
+        "ICML",
+        "IEEE Transactions on Knowledge and Data Engineering",
+        "KDD",
+        "NeurIPS",
+        "SIGMOD",
+        "Science China Information Sciences",
+        "VLDB",
+    }
+    assert all(record["venue"] in leading_venues or record["award"] for record in recent_selected)
 
 
 def test_publication_filter_javascript_is_loaded_globally():

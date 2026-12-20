@@ -1,76 +1,107 @@
-# Introduction
+<div class="homepage-v2">
 
-/// html | div.hero-art-container
-<canvas id="hero-art" class="hero-art-canvas" data-art-type="network" data-animated="true"></canvas>
-<div class="hero-art-overlay">
-  <div class="hero-art-text">
-    <h2>Exploring the Intersection of Data, AI, and Science</h2>
-    <p>Research-driven innovation in databases, machine learning, and cross-disciplinary applications</p>
+<section class="home-hero" aria-labelledby="home-hero-title">
+  <div class="home-hero__copy">
+    <p class="home-kicker">WEI WANG · HKUST(GZ)</p>
+    <h1 id="home-hero-title">Better systems for data, AI, and people.</h1>
+    <div class="home-intro">
+      <p>I am a tenured Professor in the Data Science and Analytics domain and Associate Dean of the Information Hub at HKUST(GZ), with an affiliated appointment at HKUST and a joint appointment with the Division of Emerging Interdisciplinary Areas.</p>
+      <p>My work has received recognition including SIGSPATIAL Best Vision Paper, SIGCOMM Best Paper, ICMR Best Paper, the ICASSP Top 3% Paper distinction, and the DASFAA Best Student Paper award.</p>
+    </div>
+    <div class="home-actions" aria-label="Start here">
+      <a class="home-button home-button--primary" href="research/">Explore the research</a>
+      <a class="home-button home-button--quiet" href="intro/publications_selected/">Browse selected papers</a>
+    </div>
+    <p class="home-meta">Current focus <strong>DB + AI · LLMs and agents · AI for Science · AI for Education</strong></p>
   </div>
+  <div class="home-hero__visual home-hero__visual--photo" aria-label="Portrait of Wei Wang, Professor at HKUST(GZ)">
+    <img class="home-hero__photo" src="weiw-photo.jpg" alt="Wei Wang, Professor at HKUST(GZ), wearing a blue shirt" />
+    <div class="home-photo-overlay" aria-hidden="true"></div>
+    <div class="home-photo-caption">
+      <span class="home-photo-caption__eyebrow">DATA · AI · PEOPLE</span>
+      <strong>Wei Wang</strong>
+      <span>Professor and Associate Dean</span>
+    </div>
+    <div class="home-photo-label home-photo-label--one">DB</div>
+    <div class="home-photo-label home-photo-label--two">LLM</div>
+    <div class="home-photo-label home-photo-label--three">AI4S</div>
+  </div>
+</section>
+
+<section class="home-route" aria-labelledby="home-route-title">
+  <div class="home-section-heading">
+    <p class="home-kicker">START HERE</p>
+    <h2 id="home-route-title">Choose the route that matches what you need.</h2>
+  </div>
+  <div class="home-route-grid">
+    <a class="home-route-card" href="research/">
+      <span class="home-route-card__index">01</span>
+      <h3>Understand the research</h3>
+      <p>Get an overview of the four research areas, the questions they address, and representative results.</p>
+      <span class="home-route-card__link">Research overview →</span>
+    </a>
+    <a class="home-route-card" href="intro/publications_selected/">
+      <span class="home-route-card__index">02</span>
+      <h3>Find the papers</h3>
+      <p>Filter selected publications by topic, venue, and research thread.</p>
+      <span class="home-route-card__link">Selected publications →</span>
+    </a>
+    <a class="home-route-card" href="teaching/">
+      <span class="home-route-card__index">03</span>
+      <h3>Use the materials</h3>
+      <p>Explore courses, tutorials, talks, and reusable teaching resources.</p>
+      <span class="home-route-card__link">Teaching and resources →</span>
+    </a>
+    <a class="home-route-card" href="research/vacancy/">
+      <span class="home-route-card__index">04</span>
+      <h3>Work with the group</h3>
+      <p>Learn about current openings for PhD, MPhil, RA, and visiting students.</p>
+      <span class="home-route-card__link">Prospective students →</span>
+    </a>
+  </div>
+</section>
+
+<section class="home-latest" aria-labelledby="home-latest-title">
+  <div class="home-section-heading home-section-heading--split">
+    <div>
+      <p class="home-kicker">LATEST ACCEPTED PAPERS</p>
+      <h2 id="home-latest-title">New work, now in the open.</h2>
+    </div>
+    <a class="home-text-link" href="intro/publications_selected/">See all selected publications →</a>
+  </div>
+  <div class="home-paper-grid">
+    <a class="home-paper-card" href="https://openreview.net/forum?id=M752QnEbXC">
+      <span class="home-paper-card__venue">ICLR · 2027</span>
+      <h3>CoPE</h3>
+      <p>Co-Evolving Policy and Experience via Context Distillation for Open-Ended Generation.</p>
+      <span>OpenReview ↗</span>
+    </a>
+    <a class="home-paper-card" href="https://openreview.net/forum?id=wG5BACjg5I">
+      <span class="home-paper-card__venue">ICLR · 2027</span>
+      <h3>Grab a Coffee</h3>
+      <p>Future-Aware Guidance for Discrete Diffusion with Compiled Objectives.</p>
+      <span>OpenReview ↗</span>
+    </a>
+    <a class="home-paper-card" href="https://openreview.net/forum?id=m9BaD4FirT">
+      <span class="home-paper-card__venue">ICLR · 2027</span>
+      <h3>Training Beyond Reach</h3>
+      <p>Recursive Self-Improvement with Verifiable Circuit Tasks.</p>
+      <span>OpenReview ↗</span>
+    </a>
+    <a class="home-paper-card" href="https://openreview.net/forum?id=imHe7TNqcy">
+      <span class="home-paper-card__venue">AAAI · 2027</span>
+      <h3>Hidden Confidence</h3>
+      <p>Certified LLM Judgment via Adaptive Representation Search.</p>
+      <span>OpenReview ↗</span>
+    </a>
+    <a class="home-paper-card" href="intro/publications_selected/">
+      <span class="home-paper-card__venue">VLDB · 2027</span>
+      <h3>HRNN</h3>
+      <p>A hybrid graph index for efficient reverse k-nearest neighbor search on high-dimensional vectors.</p>
+      <span>See the publication list →</span>
+    </a>
+  </div>
+</section>
+
+
 </div>
-///
-
-<div class="grid" markdown>
-
-
-
-
-
-</div>
-
-
-/// html | div[style='float: left; width: 30%;']
-![](weiw-photo.jpg){width=300, loading=lazy}
-///
-
-/// html | div[style='float: right;width: 65%;']
-I am currently a tenured **Professor** in the [Data Science and Anaytics （数据科学与分析学域）](https://infh.hkust-gz.edu.cn/en/academics/dsa), and the **Associate Dean** of [Information Hub （信息枢纽）](https://hkust-gz.edu.cn/academics/four-hubs/information-hub), [The Hong Kong University of Science and Technology (Guangzhou)](http://hkust-gz.edu.cn), and I am also an affiliated Professor at [HKUST](http://www.ust.hk). I hold a joint appointment with the [Division of Emerging Interdisciplinary Areas (EMIA)](https://emia.hkust.edu.hk/) at HKUST. Previously, I was a Redbird Visiting Professor in the [Department of Computer Science and Engineering](http://www.cse.ust.hk), [HKUST](http://www.ust.hk), and a **Professor** in the School of Computer Science and Engineering, University of New South Wales, Australia. 
-
-/// admonition | Contact
-- Email:  `weiwcs AT ust.hk`
-- Office: W4 515 ([Campus Map](https://amat.hkust-gz.edu.cn/wp-content/uploads/2024/03/map@2x.jpg), [Campus Navigator](https://itd.hkust-gz.edu.cn/en/detail-361))
-- Google Scholar: [https://scholar.google.com/citations?user=wLtu3FYAAAAJ&hl=en](https://scholar.google.com/citations?user=wLtu3FYAAAAJ&hl=en)
-- Github: [https://github.com/DBAIWangGroup](https://github.com/DBAIWangGroup)
-///
-
-///
-
-/// html | div[style='clear: both;']
-///
-
-
-# Research
-
-My research areas include **Databases**, **Algorithms**, **Artificial Intelligence** and **Cross-disciplinary Topics**. I have published research papers in these areas, with a majority of them in prestigious international journal and conferences. 
-
-I have won several awards, including **SIGSPATIAL Best Vision Paper**, **ICASSP 2023 Top 3% Paper**, **SIGCOMM 2022 Best Paper**, **ICMR 2021 Best Paper** and **DASFAA 2016 Best Student Paper** awards. In addition, several pieces of my research have been deployed in industrial projects and products. 
-
-
-My current research interests are: 
-
-* <mark>Integration of database and artificial intelligence technologies</mark>, including learned indexes, learned algorithms and optimizations, and intelligent data preprocess and postprocessing (e.g., data cleansing/integration and NLP interface for DB/applications). 
-* <mark>Machine Learning and Deep Learning</mark>, including <mark>Large Language Models</mark>, <mark>Theoretical Aspects of Machine/deep Learning</mark>, and <mark>Agentic AI</mark>.
-* <mark>Understanding high-dimensional data</mark>, including its structure, properties, and algorithms (e.g., vector databases). 
-* <mark>Cross-disciplinary research and applications</mark>, including <mark>Material Informatics</mark> (e.g., material property prediction, material design, physics-informed neural networks, sybmolic regression, etc.), <mark>AI for Science</mark> (e.g., neural operator learning for solving PDEs), and <mark>AI for Education</mark>. 
-
-
-Also see 
-
-* [my Google Scholar page](https://scholar.google.com/citations?hl=en&user=wLtu3FYAAAAJ&pagesize=100&view_op=list_works) for a fairly up-to-date, manually curated list of publications --- my name is a challenge for Named Entity Disambiguation (e.g., ["The base name with the most different numeric suffixes (i.e., identified authors) is Wei Wang"](https://blog.dblp.org/2020/03/18/name-disambiguation-suffixes-in-dblp/) and motivated me to work on [Entity Resolution](./resources/tutorials/ER21-tutorial-entity-resolution.md)
-* [my GitHub page](https://github.com/DBAIWangGroup) for a list of code repositories for my teaching and research. 
-
-# Teaching
-
-- I am the **Computer Science Coordinator** of HKUST(GZ), in charge of all Computer Science-related courses in the first two years for our UG students. 
-- I am overseeing UG teaching related issues in the Information Hub, HKUST(GZ). 
-- Currently, we are building AI4Edu systems based on Large Language Models, with the aim to explore new learning paradigms. 
-
-# Service
-
-I am an Associate Editor of IEEE TKDE, Journal of Material Informatics, and Data Science and Engineering. I also served as PC Co-chairs of [IEEE BigData 2023](http://bigdataieee.org/BigData2023/) and APWeb 2012, PC Vice-chairs of ICDE 2014 and 2018. I also served in other organizational roles in many conferences and workshops, as well as reviewers and PC members for major journals and conferences.  
-
-I am the Vice Directors of Guangzhou Municipal Key Laboratory of Materials Informatics, Guangzhou Municipal Key Laboratory of Electronic Design Automation, Guangzhou Municipal Key Laboratory of Big Data and Intelligence. 
-
-# Prospective Student
-
-I am always looking for curious and motivated PhD/MPhil/RA/Visiting student to join our lab at HKUST(GZ). Please read [**this post** for the current vacancy (**2025**)](./research/vacancy.md). 

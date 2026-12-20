@@ -105,6 +105,26 @@ VENUE_FAMILY_TAGS = {
     "VLDB": ["VLDB"],
 }
 
+# Recent selected papers use a deliberately narrow set of leading venues. Older
+# award-winning papers can still be selected through their explicit award.
+RECENT_SELECTED_VENUES = {
+    "AAAI",
+    "ACM Multimedia",
+    "ACL",
+    "COLM",
+    "CVPR",
+    "EMNLP",
+    "ICDE",
+    "ICLR",
+    "ICML",
+    "IEEE Transactions on Knowledge and Data Engineering",
+    "KDD",
+    "NeurIPS",
+    "SIGMOD",
+    "Science China Information Sciences",
+    "VLDB",
+}
+
 AREA_ALIASES = {
     "APP": "App",
     "APPLICATION": "App",
@@ -592,6 +612,15 @@ def render_publications_page(records: list[dict[str, Any]], heading: str, output
         f"# {heading}",
         "",
     ]
+    if heading == "Selected Publications":
+        parts.extend([
+            '<div class="selected-publications-intro">',
+            "<p>This page highlights award-winning papers and recent work from leading conferences and journals.</p>",
+            "<p>For papers from 2025 onward, recent selections are limited to main-track work in AAAI, ACM Multimedia, ACL, COLM, CVPR, EMNLP, ICDE, ICLR, ICML, IEEE TKDE, KDD, NeurIPS, SIGMOD, Science China Information Sciences, and VLDB. Award-winning papers remain included as a separate distinction.</p>",
+            "<p>Use the tags to browse by research area, venue, or distinction.</p>",
+            "</div>",
+            "",
+        ])
     parts.extend(render_filter_controls(records))
     parts.extend([
         "<ul>",

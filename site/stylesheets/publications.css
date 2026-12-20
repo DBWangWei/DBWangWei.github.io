@@ -200,3 +200,19 @@ li {
     z-index: 1;
     margin-bottom: 5px;
 }
+
+.selected-publications-intro {
+  border-left: 3px solid var(--home-orange, #e26b3d);
+  color: var(--home-muted, #566276);
+  margin: 0 0 1.5rem;
+  max-width: 760px;
+  padding: 0.1rem 0 0.1rem 1rem;
+}
+
+.selected-publications-intro p {
+  margin: 0;
+}
+
+.selected-publications-intro p + p {
+  margin-top: 0.35rem;
+}

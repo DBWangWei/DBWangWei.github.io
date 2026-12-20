@@ -1,0 +1,26 @@
+.home-hero__visual--photo {
+  isolation: isolate;
+}
+
+.home-three-layer {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+}
+
+.home-three-layer canvas {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.home-hero__photo {
+  z-index: 0;
+}
+
+@media (max-width: 760px), (prefers-reduced-motion: reduce) {
+  .home-three-layer {
+    display: none;
+  }
+}

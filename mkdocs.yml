@@ -40,11 +40,13 @@ extra_css:
   - stylesheets/publications.css
   - stylesheets/research-chat.css
   - stylesheets/computational-art.css
+  - stylesheets/home-three.css
 
 extra_javascript:
   - javascripts/publication-filters.js
   - javascripts/research-chat.js
   - javascripts/computational-art.js
+  - javascripts/homepage-three.js
 
 markdown_extensions:
   - attr_list
@@ -63,38 +65,40 @@ plugins:
 
 
 nav:
-  - About Me: 
-    - Introduction: index.md
-    - Research: research/index.md
-    - Projects: intro/projects.md
-    - Selected Publications: intro/publications_selected.md
-    - All Publications: intro/publications.md
-    - Selected Talks: intro/talks_selected.md
-    - Talks: intro/talks.md
-    - Teaching: intro/teaching.md
+  - Home: index.md
   - Research:
-    - Research Overview: research/index.md
-    - Current Research: 
-      - DB: research/DB.md
-      - LLM: research/LLM.md
-      - AI4S: research/AI4S.md
-    - Past Research: 
+    - Overview: research/index.md
+    - Current areas:
+      - DB + AI: research/DB.md
+      - LLMs and agents: research/LLM.md
+      - AI for Science: research/AI4S.md
+      - AI for Education: research/AI4Edu.md
+    - Earlier work:
       - Similarity Query Processing: research/simqp.md
       - Keyword Search: research/keywordS.md
-      - Spatial DB: research/spatialdb.md     
-    - Vacancy: research/vacancy.md
+      - Spatial Databases: research/spatialdb.md
+    - Prospective students: research/vacancy.md
+  - Publications:
+    - Selected publications: intro/publications_selected.md
+    - All publications: intro/publications.md
   - Teaching:
-    - Overview: teaching/index.md
+    - Courses taught: teaching/index.md
     - DSAA1001: DSAA1001/index.md
     - DSAA2043: DSAA2043/index.md
+  - Talks and projects:
+    - Projects: intro/projects.md
+    - Selected talks: intro/talks_selected.md
+    - Talks: intro/talks.md
   - Resources:
-    - Tutorial:
-      - ER21 - Entity Resolution: resources/tutorials/ER21-tutorial-entity-resolution.md
-      - KDD21 - Similarity Query Processing: resources/tutorials/KDD21-tutorial-simqp-high-dim.md
-      - VLDB20 - Similarity Query Processing: resources/tutorials/VLDB20-tutorial-simqp-high-dim.md
-      - SIGMOD09 - Keyword Search: resources/tutorials/SIGMOD09-tutorial-keywordquery-in-db.md
+    - Tutorials:
+      - ER21 · Entity Resolution: resources/tutorials/ER21-tutorial-entity-resolution.md
+      - KDD21 · Similarity Query Processing: resources/tutorials/KDD21-tutorial-simqp-high-dim.md
+      - VLDB20 · Similarity Query Processing: resources/tutorials/VLDB20-tutorial-simqp-high-dim.md
+      - SIGMOD09 · Keyword Search: resources/tutorials/SIGMOD09-tutorial-keywordquery-in-db.md
     - Computational Art: resources/art.md
     - Pseudo-random Pix: resources/pix.md
+  - Notes:
+    - Mottos and research notes: notes.md
 
 
 ## comments

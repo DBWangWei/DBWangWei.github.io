@@ -1,49 +1,59 @@
 ---
 tags:
   - research
-  - github
   - info
-  - resource
-  - teaching
 ---
 
-# Research 
+# Research overview
 
-## Points to Ponder
+My research develops systems that help people work with complex data, models, and scientific knowledge. The current program has four connected areas. Each area page is a living draft with a short explanation, representative results, and a publication trail that can be expanded over time.
 
-- [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm), by RICHARD P. FEYNMAN. 
+<div class="research-overview-grid">
 
-- ![](./fig/the-illustrated-guide-to-a-phd1.jpg){width=300, align=left}
-  [The illustrated guide to a Ph.D.](https://matt.might.net/articles/phd-school-in-pictures/), by Matthew Might.    
-<div />
+<div class="research-overview-card research-overview-card--blue">
+<h3>01 · DB + AI</h3>
+<p>Scalable data systems for high-dimensional search, graph data, entity resolution, and learned indexes.</p>
+<p><a href="DB/">Open the DB + AI page →</a></p>
+</div>
 
-- ![](./fig/1_JaTZuVHTpjJ_aBtXOz304g.webp){width=300, align=left}
-  [The Art of Research Paper Writing and the Research Iceberg Analogy](https://medium.com/navigating-academia/the-art-of-research-paper-writing-and-the-research-iceberg-analogy-bf8e4fcabb5), by Tadayoshi Kohno.
-<div />
+<div class="research-overview-card research-overview-card--orange">
+<h3>02 · LLMs and agents</h3>
+<p>Language systems that reason, follow constraints, learn from feedback, and make uncertainty visible.</p>
+<p><a href="LLM/">Open the LLM page →</a></p>
+</div>
 
-- In the era of human-level AI, what is the relevant and novel research then? 
+<div class="research-overview-card research-overview-card--green">
+<h3>03 · AI for Science</h3>
+<p>Structure-preserving models for PDEs, neural operators, scientific simulation, and engineering discovery.</p>
+<p><a href="AI4S/">Open the AI for Science page →</a></p>
+</div>
 
+<div class="research-overview-card research-overview-card--violet">
+<h3>04 · AI for Education</h3>
+<p>Early work on learning environments, course design, and AI-supported educational practice.</p>
+<p><a href="AI4Edu/">Open the AI for Education page →</a></p>
+</div>
 
+</div>
 
-## Mottos
+## What counts as a result here
 
-- “Study hard what interests you the most in the most undisciplined, irreverent and original manner possible.” – Richard Feynmann
+The pages are organized around outcomes rather than a list of keywords. They point to methods, systems, benchmarks, and papers that make a research question concrete.
 
+- **Data systems** make search, indexing, and graph operations more efficient and dependable.
+- **Language systems** make reasoning, alignment, clarification, and repair more controllable.
+- **Scientific models** preserve structure while improving the cost and flexibility of simulation.
+- **Educational systems** connect research ideas with courses, learning activities, and usable tools.
 
+## A research path through the site
 
-- ![](./fig/2560px-Inscription_on_Broom_Bridge_(Dublin)_regarding_the_discovery_of_Quaternions_multiplication_by_Sir_William_Rowan_Hamilton.jpg){width=300, align=left}
-"Every morning in the early part of October 1843, on my coming down to breakfast, your brother William Edwin and yourself used to ask me: "Well, Papa, can you multiply triples?" Whereto I was always obliged to reply, with a sad shake of the head, "No, I can only add and subtract them." – History of quaternions (Wikipedia)
-<div />
+- Start with a [current area](DB.md), [LLM and agent work](LLM.md), [AI for Science](AI4S.md), or [AI for Education](AI4Edu.md).
+- Use the [selected publications](../intro/publications_selected.md) page to browse across areas.
+- Read the [full publication list](../intro/publications.md) when you want the complete record.
+- See [past research](simqp.md), [keyword search](keywordS.md), and [spatial databases](spatialdb.md) for earlier foundations.
 
-- “Failure is a good option, if you are not failing you're not trying hard enough.” ― Elon Musk
+## Open questions
 
-- “Any fool can make something complicated. It takes a genius to make it simple.” ― Woody Guthrie 
+The boundaries between these areas are deliberately porous. A recurring question is how to build systems that are efficient enough to use, expressive enough to model real problems, and transparent enough to support people making decisions with them.
 
-- “The path isn't a straight line; it’s a spiral. You continually come back to things you thought you understood and see deeper truths.”
-― Barry H. Gillespie
-
-- “苟日新，日日新，又日新” ― 《礼记·大学》
-
-- “庖丁解牛；惟手熟尔” ― 《庄子・养生主》；《卖油翁》
-
-- “To live is the rarest thing in the world. Most people exist, that is all.” ― Oscar Wilde
+> The area pages below are draft research summaries generated from the current publication record. I will keep refining the framing, links, and project-level details.
