@@ -30,7 +30,7 @@ My research develops systems that help people work with complex data, models, an
 
 <div class="research-overview-card research-overview-card--violet">
 <h3>04 · AI for Education</h3>
-<p>Early work on learning environments, course design, and AI-supported educational practice.</p>
+<p>Education 2.0, TDAA, and learning environments that use AI while preserving agency, productive struggle, and human judgment.</p>
 <p><a href="AI4Edu/">Open the AI for Education page →</a></p>
 </div>
 
