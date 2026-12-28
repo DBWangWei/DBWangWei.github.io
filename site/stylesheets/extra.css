@@ -73,6 +73,9 @@
 .home-route-card h3, .home-track h3, .home-paper-card h3 { font-size: 1.22rem; letter-spacing: -0.02em; margin: 2.5rem 0 0.65rem; }
 .home-route-card p, .home-track p, .home-paper-card p { color: var(--home-muted); font-size: 0.92rem; line-height: 1.55; }
 .home-route-card__link, .home-track a, .home-paper-card > span:last-child, .home-text-link { color: var(--home-blue); font-size: 0.84rem; font-weight: 800; text-decoration: none; }
+.home-route-card__links { display: flex; flex-wrap: wrap; gap: 0.55rem 0.9rem; margin-top: 1.1rem; }
+.home-route-card__links a { color: var(--home-blue); font-size: 0.84rem; font-weight: 800; text-decoration: none; }
+.home-route-card__links a:hover, .home-route-card__links a:focus-visible { text-decoration: underline; }
 .home-track { border-top: 4px solid var(--home-blue); min-height: 255px; }
 .home-track--orange { border-top-color: var(--home-orange); }
 .home-track--green { border-top-color: var(--home-green); }
@@ -99,6 +102,16 @@
 .research-overview-card h3 { font-size: 1.15rem; margin: 0 0 0.9rem; }
 .research-overview-card p { color: var(--home-muted, #566276); line-height: 1.6; }
 .research-overview-card a { font-weight: 750; }
+.teaching-pathway-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 1.8rem 0 2.5rem; }
+.teaching-pathway-card { border: 1px solid var(--home-line, #d9dee7); border-top: 4px solid var(--home-blue, #2855b8); padding: 1.25rem 1.35rem 1.4rem; }
+.teaching-pathway-card:nth-child(2) { border-top-color: var(--home-violet, #7355a8); }
+.teaching-pathway-card h3 { margin-top: 0; }
+.teaching-pathway-card p { color: var(--home-muted, #566276); line-height: 1.6; }
+.teaching-pathway-card a { font-weight: 750; }
+.edu-press-figure { margin: 2rem auto 2.5rem; max-width: 560px; }
+.edu-press-figure img { display: block; height: auto; width: 100%; }
+.edu-press-figure figcaption { color: var(--home-muted, #566276); font-size: 0.86rem; margin-top: 0.6rem; text-align: center; }
 @media (max-width: 760px) {
   .research-overview-grid { grid-template-columns: 1fr; }
+  .teaching-pathway-grid { grid-template-columns: 1fr; }
 }

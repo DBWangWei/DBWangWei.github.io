@@ -561,10 +561,11 @@ def render_record(record: dict[str, Any], output_page: Path) -> str:
         if normalize_filter_value(tag)
     )
     venue_value = normalize_filter_value(record["venue"])
+    record_anchor = f'pub-{normalize_filter_value(record["id"])}'
     return "\n".join(
         [
             "<li>",
-            f'  <div class="pub-entry" data-publication-entry="true" data-tags="{escape(tag_values, quote=True)}" data-venue="{escape(venue_value, quote=True)}" data-year="{record["year"]}">',
+            f'  <div class="pub-entry" data-publication-entry="true" data-tags="{escape(tag_values, quote=True)}" data-venue="{escape(venue_value, quote=True)}" data-year="{record["year"]}" id="{escape(record_anchor, quote=True)}">',
             f'    <div class="pub-content"><span class="pub-title">{escape(record["title"])}</span>, <span class="pub-authors">{escape(record["authors_display"])}</span>. <span class="pub-venue">{escape(record["venue"])}</span>, {record["year"]}.{links_html}{note_html}</div>',
             f'    <div class="pub-tags">{tags_html}</div>',
             "  </div>",
