@@ -1162,6 +1162,45 @@
     },
     {
       "areas": [
+        "AI4Edu"
+      ],
+      "authors": [
+        "Jin-Guo Liu",
+        "Shang-Qi Lu",
+        "Xin-Ran Shi",
+        "Long-Li Zheng",
+        "Wei Wang"
+      ],
+      "authors_display": "Jin-Guo Liu, Shang-Qi Lu, Xin-Ran Shi, Long-Li Zheng, and Wei Wang",
+      "award": null,
+      "entry_type": "article",
+      "fingerprint": "test driven ai assisted learning replacing lectures with weekly closed book tests::2026::liu",
+      "id": "fervvac:arXiv26-TDAA",
+      "note": "Preprint. arXiv:2606.23315 [cs.CY].",
+      "pdf": null,
+      "provenance": {
+        "areas": "manual",
+        "pdf": "missing",
+        "selected": "manual",
+        "url": "bib"
+      },
+      "selected": false,
+      "sort_key": [
+        2026,
+        "test driven ai assisted learning replacing lectures with weekly closed book tests",
+        "fervvac:arXiv26-TDAA"
+      ],
+      "source": "merged.bib",
+      "tags": [
+        "AI4Edu"
+      ],
+      "title": "Test-Driven, AI-Assisted Learning: Replacing Lectures with Weekly Closed-Book Tests",
+      "url": "https://arxiv.org/abs/2606.23315",
+      "venue": "arXiv",
+      "year": 2026
+    },
+    {
+      "areas": [
         "AI4S",
         "PDE"
       ],
@@ -9174,7 +9213,7 @@
     }
   ],
   "summary": {
-    "all_count": 233,
+    "all_count": 234,
     "selected_count": 40,
     "year_range": [
       2001,

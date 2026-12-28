@@ -26,6 +26,7 @@ DEFAULT_EXTERNAL_BIB = Path("/Users/weiwang/weiw/Research/=Grant.Proposal/my-bib
 
 AREA_TOOLTIPS = {
     "AI4S": "AI for Science",
+    "AI4Edu": "AI for Education",
     "ANN": "Approximate Nearest Neighbor",
     "AdvML": "Adversarial ML",
     "App": "Applications",
@@ -131,6 +132,7 @@ AREA_ALIASES = {
     "APPLICATIONS": "App",
     "ADVML": "AdvML",
     "AI4S": "AI4S",
+    "AI4EDU": "AI4Edu",
     "ANN": "ANN",
     "DB": "DB",
     "DEEPLEARNING": "DL",

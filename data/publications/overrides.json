@@ -55,6 +55,13 @@
   "fervvac:aclf26-IDEA": {
     "selected": false
   },
+  "fervvac:arXiv26-TDAA": {
+    "areas": [
+      "AI4Edu"
+    ],
+    "note": "Preprint. arXiv:2606.23315 [cs.CY].",
+    "selected": false
+  },
   "fervvac:ccec26-CrossLevelTraining": {
     "selected": false
   },
