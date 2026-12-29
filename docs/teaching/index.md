@@ -43,6 +43,7 @@ These two interactive pages are intended to help students turn a course catalogu
 ## Teaching-related materials
 
 - [**CUHK(SZ)26-CLEAR-Edu-2.0.pdf**](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf) — slides for the CLEAR talk *When AI Can Do the Work: Rethinking Undergraduate Learning*.
+- [**CUHK(SZ)26-CLEAR-Edu-2.0.pptx**](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pptx) — PowerPoint version of the same CLEAR slides, for playback.
 - [**本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例**](../intro/publications.md#pub-fervvac-ccec26-crossleveltraining) — the CCEC 2026 publication with Guoming Tang.
 
 ## Course leadership at UNSW

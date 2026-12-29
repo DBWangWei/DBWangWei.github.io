@@ -40,12 +40,15 @@
       <p>Get an overview of the four research areas, the questions they address, and representative results.</p>
       <span class="home-route-card__link">Research overview →</span>
     </a>
-    <a class="home-route-card" href="intro/publications_selected/">
+    <div class="home-route-card">
       <span class="home-route-card__index">02</span>
       <h3>Find the papers</h3>
       <p>Filter selected publications by topic, venue, and research thread.</p>
-      <span class="home-route-card__link">Selected publications →</span>
-    </a>
+      <div class="home-route-card__links">
+        <a href="intro/publications_selected/">Selected publications →</a>
+        <a href="intro/topics/?view=jigsaw">Explore by topic →</a>
+      </div>
+    </div>
     <div class="home-route-card">
       <span class="home-route-card__index">03</span>
       <h3>Teaching related</h3>
@@ -53,6 +56,7 @@
       <div class="home-route-card__links">
         <a href="teaching/">Teaching page →</a>
         <a href="teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf">CLEAR slides →</a>
+        <a href="teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pptx">CLEAR slides (PPTX) →</a>
         <a href="intro/publications/#pub-fervvac-ccec26-crossleveltraining">Guoming Tang paper →</a>
       </div>
     </div>
