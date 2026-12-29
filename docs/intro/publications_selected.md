@@ -7,23 +7,25 @@ tags:
 
 <div class="selected-publications-intro">
 <p>This page highlights award-winning papers and recent work from leading conferences and journals.</p>
+<details><summary>How papers are selected</summary>
 <p>For papers from 2025 onward, recent selections are limited to main-track work in AAAI, ACM Multimedia, ACL, COLM, CVPR, EMNLP, ICDE, ICLR, ICML, IEEE TKDE, KDD, NeurIPS, SIGMOD, Science China Information Sciences, and VLDB. Award-winning papers remain included as a separate distinction.</p>
-<p>Use the tags to browse by research area, venue, or distinction.</p>
+</details>
 </div>
 
 <div class="pub-filters" data-selected-tag="" data-selected-venue="">
-  <div class="pub-filter-group" data-filter-group="tags">
-    <span class="pub-filter-label">Tags</span>
+  <div class="pub-filter-group" data-filter-group="tags" role="group" aria-label="Topics and distinctions">
     <div class="pub-filter-options"><button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="llm">LLM</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="dl">DL</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="xai">XAI</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="ann">ANN</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="high-dim">High-Dim</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="db">DB</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="vldb">VLDB</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="graph">Graph</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="ai4s">AI4S</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="pde">PDE</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="app">App</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="theory">Theory</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="best-vision-paper">Best Vision Paper</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="top-3-paper">Top 3% Paper</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="best-paper">Best Paper</button> <button type="button" class="pub-filter-chip" data-filter-group="tags" data-value="advml">AdvML</button></div>
   </div>
-  <div class="pub-filter-group" data-filter-group="venues">
-    <span class="pub-filter-label">Venues</span>
-    <div class="pub-filter-options"><button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="iclr">ICLR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="aaai">AAAI</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="vldb">VLDB</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="sigmod">SIGMOD</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="science-china-information-sciences">Science China Information Sciences</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="emnlp">EMNLP</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="kdd">KDD</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="ieee-transactions-on-knowledge-and-data-engineering">IEEE Transactions on Knowledge and Data Engineering</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icml">ICML</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="colm">COLM</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="cvpr">CVPR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icde">ICDE</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="neurips">NeurIPS</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acm-multimedia">ACM Multimedia</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="acm-sigspatial">ACM SIGSPATIAL</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icassp">ICASSP</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="sigcomm">SIGCOMM</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="icmr">ICMR</button> <button type="button" class="pub-filter-chip" data-filter-group="venues" data-value="dbkda">DBKDA</button></div>
+  <div class="pub-filter-tools">
+    <select class="pub-venue-select" data-filter-group="venues" aria-label="Filter by venue">
+      <option value="">All venues (19)</option><option value="aaai">AAAI</option><option value="acm-multimedia">ACM Multimedia</option><option value="acm-sigspatial">ACM SIGSPATIAL</option><option value="colm">COLM</option><option value="cvpr">CVPR</option><option value="dbkda">DBKDA</option><option value="emnlp">EMNLP</option><option value="icassp">ICASSP</option><option value="icde">ICDE</option><option value="iclr">ICLR</option><option value="icml">ICML</option><option value="icmr">ICMR</option><option value="ieee-transactions-on-knowledge-and-data-engineering">IEEE Transactions on Knowledge and Data Engineering</option><option value="kdd">KDD</option><option value="neurips">NeurIPS</option><option value="science-china-information-sciences">Science China Information Sciences</option><option value="sigcomm">SIGCOMM</option><option value="sigmod">SIGMOD</option><option value="vldb">VLDB</option>
+    </select>
+    <button type="button" class="pub-filter-clear">Clear filters</button>
+    <output class="pub-count" aria-live="polite">40 papers</output>
   </div>
-  <button type="button" class="pub-filter-clear">Clear filters</button>
 </div>
 
-<ul>
+<ul class="pub-list">
 
 <h2 class="year-separator" data-publication-year="2027">2027</h2>
 
@@ -50,14 +52,14 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ann high-dim db vldb" data-venue="vldb" data-year="2027" id="pub-fervvac-vldb27-hrnn">
-    <div class="pub-content"><span class="pub-title">HRNN: A Hybrid Graph Index for Efficient Reverse k-Nearest Neighbor Search on High-Dimensional Vectors</span>, <span class="pub-authors">Wenxuan Xia, Mingyu Yang, Wentao Li, and Wei Wang</span>. <span class="pub-venue">VLDB</span>, 2027.</div>
+    <div class="pub-content"><span class="pub-title">HRNN: A Hybrid Graph Index for Efficient Reverse k-Nearest Neighbor Search on High-Dimensional Vectors</span>, <span class="pub-authors">Wenxuan Xia, Mingyu Yang, Wentao Li, and Wei Wang</span>. <span class="pub-venue">VLDB</span>, 2027. <span class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2606.03225">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Approximate Nearest Neighbor">ANN</span> <span class="pub-tag" data-tooltip="High-dimensional Data">High-Dim</span> <span class="pub-tag" data-tooltip="Database Systems">DB</span> <span class="pub-tag" data-tooltip="VLDB">VLDB</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ann db graph" data-venue="sigmod" data-year="2027" id="pub-fervvac-sigmod27-reverseneighbormerge">
-    <div class="pub-content"><span class="pub-title">Reverse Neighbor Sliding and Order Selection for Efficient Multi-Proximity Graph Merging</span>, <span class="pub-authors">Liuchang Jing, Mingyu Yang, Lei Li, Jianbin Qin, and Wei Wang</span>. <span class="pub-venue">SIGMOD</span>, 2027.</div>
+    <div class="pub-content"><span class="pub-title">Reverse Neighbor Sliding and Order Selection for Efficient Multi-Proximity Graph Merging</span>, <span class="pub-authors">Liuchang Jing, Mingyu Yang, Lei Li, Jianbin Qin, and Wei Wang</span>. <span class="pub-venue">SIGMOD</span>, 2027. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1145/3856366">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Approximate Nearest Neighbor">ANN</span> <span class="pub-tag" data-tooltip="Database Systems">DB</span> <span class="pub-tag" data-tooltip="Graph">Graph</span></div>
   </div>
 </li>
@@ -80,7 +82,7 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s xai" data-venue="science-china-information-sciences" data-year="2026" id="pub-fervvac-scis26-tcadcalibration">
-    <div class="pub-content"><span class="pub-title">Automatic TCAD Calibration Based on Bayesian Optimization for SiC MOSFET</span>, <span class="pub-authors">Mengyao Zhao, Yanji He, Zhenya Wang, Yong Gu, Tianchun Nie, Yu Huang, Runhua Huang, Song Bai, Haining Shi, Wei Wang, Jiaxing Wei, Sheng Li, Yongjia Li, Jie Ma, Siyang Liu, Long Zhang, and Weifeng Sun</span>. <span class="pub-venue">Science China Information Sciences</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">Automatic TCAD Calibration Based on Bayesian Optimization for SiC MOSFET</span>, <span class="pub-authors">Mengyao Zhao, Yanji He, Zhenya Wang, Yong Gu, Tianchun Nie, Yu Huang, Runhua Huang, Song Bai, Haining Shi, Wei Wang, Jiaxing Wei, Sheng Li, Yongjia Li, Jie Ma, Siyang Liu, Long Zhang, and Weifeng Sun</span>. <span class="pub-venue">Science China Information Sciences</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1007/s11432-025-4974-4">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Explainable AI">XAI</span></div>
   </div>
 </li>
@@ -94,21 +96,21 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="emnlp" data-year="2026" id="pub-fervvac-emnlp26-docfollow">
-    <div class="pub-content"><span class="pub-title">DocFollow: A Hierarchical Fine-Grained Constraints Following Benchmark in Long Contexts for LLMs</span>, <span class="pub-authors">Yanji He, Zhao Yang, Yuxin Jiang, Yiqian Yang, Jiaheng Wei, and Wei Wang</span>. <span class="pub-venue">EMNLP</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">DocFollow: A Hierarchical Fine-Grained Constraints Following Benchmark in Long Contexts for LLMs</span>, <span class="pub-authors">Yanji He, Zhao Yang, Yuxin Jiang, Yiqian Yang, Jiaheng Wei, and Wei Wang</span>. <span class="pub-venue">EMNLP</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://aclanthology.org/2026.emnlp-main.261/">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ann high-dim db" data-venue="kdd" data-year="2026" id="pub-fervvac-kdd26-e2e">
-    <div class="pub-content"><span class="pub-title">E2E: Efficient Filtered AKNN Search via Adaptive Termination</span>, <span class="pub-authors">Wenxuan Xia, Mingyu Yang, Wentao Li, and Wei Wang</span>. <span class="pub-venue">KDD</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">E2E: Efficient Filtered AKNN Search via Adaptive Termination</span>, <span class="pub-authors">Wenxuan Xia, Mingyu Yang, Wentao Li, and Wei Wang</span>. <span class="pub-venue">KDD</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1145/3770855.3817860">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Approximate Nearest Neighbor">ANN</span> <span class="pub-tag" data-tooltip="High-dimensional Data">High-Dim</span> <span class="pub-tag" data-tooltip="Database Systems">DB</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ann high-dim vldb" data-venue="vldb" data-year="2026" id="pub-fervvac-vldb26-indexselectionaknn">
-    <div class="pub-content"><span class="pub-title">Elastic Index Selection for Label-Hybrid AKNN Search</span>, <span class="pub-authors">Mingyu Yang, Wenxuan Xia, Wentao Li, Raymond Chi-Wing Wong, and Wei Wang</span>. <span class="pub-venue">VLDB</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">Elastic Index Selection for Label-Hybrid AKNN Search</span>, <span class="pub-authors">Mingyu Yang, Wenxuan Xia, Wentao Li, Raymond Chi-Wing Wong, and Wei Wang</span>. <span class="pub-venue">VLDB</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.14778/3785297.3785304">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Approximate Nearest Neighbor">ANN</span> <span class="pub-tag" data-tooltip="High-dimensional Data">High-Dim</span> <span class="pub-tag" data-tooltip="VLDB">VLDB</span></div>
   </div>
 </li>
@@ -122,7 +124,7 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s pde xai" data-venue="icml" data-year="2026" id="pub-fervvac-icml26-gaussianparticlepde">
-    <div class="pub-content"><span class="pub-title">From Basis to Basis: Gaussian Particle Representation for Interpretable PDE Operators</span>, <span class="pub-authors">Zhihao Li, Yu Feng, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">ICML</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">From Basis to Basis: Gaussian Particle Representation for Interpretable PDE Operators</span>, <span class="pub-authors">Zhihao Li, Yu Feng, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">ICML</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://proceedings.mlr.press/v306/li26aq.html">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Partial Differential Equations">PDE</span> <span class="pub-tag" data-tooltip="Explainable AI">XAI</span></div>
   </div>
 </li>
@@ -143,21 +145,21 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s" data-venue="kdd" data-year="2026" id="pub-fervvac-kdd26-m2no">
-    <div class="pub-content"><span class="pub-title">M2NO: An Efficient Multi-Resolution Operator Framework for Dynamic Multi-Scale PDE Solvers</span>, <span class="pub-authors">Zhihao Li, Zhilu Lai, Xiaobo Zhang, and Wei Wang</span>. <span class="pub-venue">KDD</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">M2NO: An Efficient Multi-Resolution Operator Framework for Dynamic Multi-Scale PDE Solvers</span>, <span class="pub-authors">Zhihao Li, Zhilu Lai, Xiaobo Zhang, and Wei Wang</span>. <span class="pub-venue">KDD</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1145/3770854.3780179">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s pde dl" data-venue="cvpr" data-year="2026" id="pub-fervvac-cvpr26-physicsfluidsr">
-    <div class="pub-content"><span class="pub-title">Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction</span>, <span class="pub-authors">Zhihao Li, Shengwei Dong, Chuang Yi, Junxuan Gao, Zhilu Lai, Zhiqiang Liu, Wei Wang, and Guangtao Zhang</span>. <span class="pub-venue">CVPR</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction</span>, <span class="pub-authors">Zhihao Li, Shengwei Dong, Chuang Yi, Junxuan Gao, Zhilu Lai, Zhiqiang Liu, Wei Wang, and Guangtao Zhang</span>. <span class="pub-venue">CVPR</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/cvpr54509.2026.02852">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Partial Differential Equations">PDE</span> <span class="pub-tag" data-tooltip="Deep Learning">DL</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ann high-dim db vldb" data-venue="vldb" data-year="2026" id="pub-fervvac-vldb26-quantprojaknn">
-    <div class="pub-content"><span class="pub-title">Quantization Meets Projection: A Happy Marriage for Approximate k-Nearest Neighbor Search</span>, <span class="pub-authors">Mingyu Yang, Liuchang Jing, Wentao Li, and Wei Wang</span>. <span class="pub-venue">VLDB</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">Quantization Meets Projection: A Happy Marriage for Approximate k-Nearest Neighbor Search</span>, <span class="pub-authors">Mingyu Yang, Liuchang Jing, Wentao Li, and Wei Wang</span>. <span class="pub-venue">VLDB</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.14778/3797919.3797931">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Approximate Nearest Neighbor">ANN</span> <span class="pub-tag" data-tooltip="High-dimensional Data">High-Dim</span> <span class="pub-tag" data-tooltip="Database Systems">DB</span> <span class="pub-tag" data-tooltip="VLDB">VLDB</span></div>
   </div>
 </li>
@@ -171,28 +173,28 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s pde dl" data-venue="neurips" data-year="2026" id="pub-fervvac-neurips26-reformulatingno">
-    <div class="pub-content"><span class="pub-title">Reformulating Neural Operators in d+1 Dimensions for Embedding Evolution</span>, <span class="pub-authors">Haoze Song, Zhihao Li, Xiaobo Zhang, Zecheng Gan, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">NeurIPS</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">Reformulating Neural Operators in d+1 Dimensions for Embedding Evolution</span>, <span class="pub-authors">Haoze Song, Zhihao Li, Xiaobo Zhang, Zecheng Gan, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">NeurIPS</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2505.11766">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Partial Differential Equations">PDE</span> <span class="pub-tag" data-tooltip="Deep Learning">DL</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="emnlp" data-year="2026" id="pub-fervvac-emnlp26-reskill">
-    <div class="pub-content"><span class="pub-title">RESKILL: Explicit Failure Attribution and Structured Repair for Interactive Language Agents</span>, <span class="pub-authors">Mengyi Deng, Xin Li, Duyi Pan, Zilin Wang, Zhiwei Li, Zhijiang Guo, and Wei Wang</span>. <span class="pub-venue">EMNLP</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">RESKILL: Explicit Failure Attribution and Structured Repair for Interactive Language Agents</span>, <span class="pub-authors">Mengyi Deng, Xin Li, Duyi Pan, Zilin Wang, Zhiwei Li, Zhijiang Guo, and Wei Wang</span>. <span class="pub-venue">EMNLP</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://aclanthology.org/2026.emnlp-main.2024/">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s pde" data-venue="neurips" data-year="2026" id="pub-fervvac-neurips26-alternationdepth">
-    <div class="pub-content"><span class="pub-title">The Alternation Depth Principle for Neural Operator Design</span>, <span class="pub-authors">Haoze Song, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">NeurIPS</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">The Alternation Depth Principle for Neural Operator Design</span>, <span class="pub-authors">Haoze Song, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">NeurIPS</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://openreview.net/forum?id=kRVhNbueWa">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Partial Differential Equations">PDE</span></div>
   </div>
 </li>
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="icml" data-year="2026" id="pub-fervvac-icml26-uaclarification">
-    <div class="pub-content"><span class="pub-title">Uncertainty-Aware Clarification in LLM Agents with Information Gain</span>, <span class="pub-authors">Mengyi Deng, Zhiwei Li, Xin Li, Tingyu Zhu, Ying Zhao, Zhijiang Guo, and Wei Wang</span>. <span class="pub-venue">ICML</span>, 2026.</div>
+    <div class="pub-content"><span class="pub-title">Uncertainty-Aware Clarification in LLM Agents with Information Gain</span>, <span class="pub-authors">Mengyi Deng, Zhiwei Li, Xin Li, Tingyu Zhu, Ying Zhao, Zhijiang Guo, and Wei Wang</span>. <span class="pub-venue">ICML</span>, 2026. <span class="pub-links"><a class="pub-link" href="https://proceedings.mlr.press/v306/deng26l.html">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
   </div>
 </li>
@@ -201,7 +203,7 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="llm" data-venue="iclr" data-year="2025" id="pub-fervvac-iclr25-bmc">
-    <div class="pub-content"><span class="pub-title">Bridging and Modeling Correlations in Pairwise Data for Direct Preference Optimization</span>, <span class="pub-authors">Yuxin Jiang, Bo Huang, Yufei Wang, Xingshan Zeng, Liangyou Li, Yasheng Wang, Xin Jiang, Lifeng Shang, Ruiming Tang, and Wei Wang</span>. <span class="pub-venue">ICLR</span>, 2025.</div>
+    <div class="pub-content"><span class="pub-title">Bridging and Modeling Correlations in Pairwise Data for Direct Preference Optimization</span>, <span class="pub-authors">Yuxin Jiang, Bo Huang, Yufei Wang, Xingshan Zeng, Liangyou Li, Yasheng Wang, Xin Jiang, Lifeng Shang, Ruiming Tang, and Wei Wang</span>. <span class="pub-venue">ICLR</span>, 2025. <span class="pub-links"><a class="pub-link" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/d41760ec1e2db105e63e98393648c763-Abstract-Conference.html">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Large Language Models">LLM</span></div>
   </div>
 </li>
@@ -229,7 +231,7 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="ai4s pde" data-venue="kdd" data-year="2025" id="pub-fervvac-kdd25-multigraphno">
-    <div class="pub-content"><span class="pub-title">Harnessing Scale and Physics: A Multi-Graph Neural Operator Framework for PDEs on Arbitrary Geometries</span>, <span class="pub-authors">Zhihao Li, Haoze SONG, Di Xiao, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">KDD</span>, 2025.</div>
+    <div class="pub-content"><span class="pub-title">Harnessing Scale and Physics: A Multi-Graph Neural Operator Framework for PDEs on Arbitrary Geometries</span>, <span class="pub-authors">Zhihao Li, Haoze SONG, Di Xiao, Zhilu Lai, and Wei Wang</span>. <span class="pub-venue">KDD</span>, 2025. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1145/3690624.3709173">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="AI for Science">AI4S</span> <span class="pub-tag" data-tooltip="Partial Differential Equations">PDE</span></div>
   </div>
 </li>
@@ -264,7 +266,7 @@ tags:
 
 <li>
   <div class="pub-entry" data-publication-entry="true" data-tags="graph" data-venue="ieee-transactions-on-knowledge-and-data-engineering" data-year="2025" id="pub-fervvac-tkde25-bipartitegraphclustering">
-    <div class="pub-content"><span class="pub-title">Structural Clustering for Bipartite Graphs</span>, <span class="pub-authors">Mingyu Yang, Wentao Li, Wei Wang, Wen Dong, Min Gao, and Lu Qin</span>. <span class="pub-venue">IEEE Transactions on Knowledge and Data Engineering</span>, 2025.</div>
+    <div class="pub-content"><span class="pub-title">Structural Clustering for Bipartite Graphs</span>, <span class="pub-authors">Mingyu Yang, Wentao Li, Wei Wang, Wen Dong, Min Gao, and Lu Qin</span>. <span class="pub-venue">IEEE Transactions on Knowledge and Data Engineering</span>, 2025. <span class="pub-links"><a class="pub-link" href="https://doi.org/10.1109/tkde.2025.3612290">Link</a></span></div>
     <div class="pub-tags"><span class="pub-tag" data-tooltip="Graph">Graph</span></div>
   </div>
 </li>

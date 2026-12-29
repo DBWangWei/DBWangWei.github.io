@@ -1,73 +1,74 @@
-function applyPublicationFilters(root) {
-  const filterRoot = root && typeof root.querySelectorAll === 'function' ? root : document;
-  filterRoot.querySelectorAll('.pub-filters').forEach(function(filters) {
-    const scope = filters.closest('article') || document;
-    const selectedTag = filters.dataset.selectedTag || '';
-    const selectedVenue = filters.dataset.selectedVenue || '';
-    const entries = Array.from(scope.querySelectorAll('[data-publication-entry="true"]'));
-    const yearHeaders = Array.from(scope.querySelectorAll('[data-publication-year]'));
+function applyPublicationFilters(filters) {
+  const scope = filters.closest('article') || document;
+  const tag = filters.dataset.selectedTag;
+  const venue = filters.querySelector('.pub-venue-select').value;
+  const entries = scope.querySelectorAll('[data-publication-entry="true"]');
+  const years = new Set();
+  let count = 0;
 
-    entries.forEach(function(entry) {
-      const tags = (entry.dataset.tags || '').split(/\s+/).filter(Boolean);
-      const venue = entry.dataset.venue || '';
-      const matchesTag = !selectedTag || tags.includes(selectedTag);
-      const matchesVenue = !selectedVenue || venue === selectedVenue;
-      entry.parentElement.hidden = !(matchesTag && matchesVenue);
-    });
-
-    yearHeaders.forEach(function(header) {
-      const year = header.dataset.publicationYear;
-      const hasVisibleEntries = entries.some(function(entry) {
-        return entry.dataset.year === year && !entry.parentElement.hidden;
-      });
-      header.hidden = !hasVisibleEntries;
-    });
-
-    filters.querySelectorAll('.pub-filter-chip').forEach(function(chip) {
-      const isTag = chip.dataset.filterGroup === 'tags';
-      const activeValue = isTag ? selectedTag : selectedVenue;
-      const isActive = chip.dataset.value === activeValue;
-      chip.classList.toggle('is-active', isActive);
-      chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-    });
+  entries.forEach(entry => {
+    const matches = (!tag || entry.dataset.tags.split(' ').includes(tag)) &&
+      (!venue || entry.dataset.venue === venue);
+    entry.parentElement.hidden = !matches;
+    if (matches) {
+      years.add(entry.dataset.year);
+      count++;
+    }
   });
+  scope.querySelectorAll('[data-publication-year]').forEach(header => {
+    header.hidden = !years.has(header.dataset.publicationYear);
+  });
+  filters.querySelectorAll('.pub-filter-chip').forEach(chip => {
+    const active = chip.dataset.value === tag;
+    chip.classList.toggle('is-active', active);
+    chip.setAttribute('aria-pressed', String(active));
+  });
+  filters.dataset.selectedVenue = venue;
+  filters.querySelector('.pub-filter-clear').disabled = !tag && !venue;
+  filters.querySelector('.pub-count').textContent = count === entries.length
+    ? count + (count === 1 ? ' paper' : ' papers')
+    : count + ' of ' + entries.length + ' papers';
 }
 
 function initializePublicationFilters(root) {
-  const filterRoot = root && typeof root.querySelectorAll === 'function' ? root : document;
-  filterRoot.querySelectorAll('.pub-filters').forEach(function(filters) {
-    if (filters.dataset.pubFiltersInitialized === 'true') {
-      return;
-    }
+  const doc = root && root.querySelectorAll ? root : document;
+  doc.querySelectorAll('.pub-filters').forEach(filters => {
+    const venue = filters.querySelector('.pub-venue-select');
+    const chips = [...filters.querySelectorAll('.pub-filter-chip')];
+    const params = new URLSearchParams(location.search);
+    filters.dataset.selectedTag = chips.find(chip => chip.dataset.value === params.get('tag'))?.dataset.value || '';
+    venue.value = params.get('venue') || '';
+    if (venue.selectedIndex < 0) venue.value = '';
+    applyPublicationFilters(filters);
+
+    if (filters.dataset.pubFiltersInitialized) return;
     filters.dataset.pubFiltersInitialized = 'true';
 
-    filters.querySelectorAll('.pub-filter-chip').forEach(function(chip) {
-      chip.addEventListener('click', function() {
-        if (chip.dataset.filterGroup === 'tags') {
-          filters.dataset.selectedTag = filters.dataset.selectedTag === chip.dataset.value ? '' : chip.dataset.value;
-        } else {
-          filters.dataset.selectedVenue = filters.dataset.selectedVenue === chip.dataset.value ? '' : chip.dataset.value;
-        }
-        applyPublicationFilters(root);
-      });
-    });
-
-    const clearButton = filters.querySelector('.pub-filter-clear');
-    if (clearButton) {
-      clearButton.addEventListener('click', function() {
-        filters.dataset.selectedTag = '';
-        filters.dataset.selectedVenue = '';
-        applyPublicationFilters(root);
-      });
+    // Keep the filtered view shareable without creating a history entry per click.
+    function update() {
+      applyPublicationFilters(filters);
+      const url = new URL(location.href);
+      for (const [key, value] of [['tag', filters.dataset.selectedTag], ['venue', venue.value]]) {
+        if (value) url.searchParams.set(key, value);
+        else url.searchParams.delete(key);
+      }
+      url.hash = '';
+      history.replaceState(history.state, '', url);
     }
+    chips.forEach(chip => chip.addEventListener('click', () => {
+      filters.dataset.selectedTag = filters.dataset.selectedTag === chip.dataset.value ? '' : chip.dataset.value;
+      update();
+    }));
+    venue.addEventListener('change', update);
+    filters.querySelector('.pub-filter-clear').addEventListener('click', () => {
+      filters.dataset.selectedTag = '';
+      venue.value = '';
+      update();
+    });
   });
-
-  applyPublicationFilters(root);
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-  initializePublicationFilters(document);
-});
+document.addEventListener('DOMContentLoaded', () => initializePublicationFilters(document));
 if (typeof document$ !== 'undefined' && document$ && typeof document$.subscribe === 'function') {
   document$.subscribe(initializePublicationFilters);
 }

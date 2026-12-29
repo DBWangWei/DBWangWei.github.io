@@ -588,18 +588,22 @@ def render_filter_controls(records: list[dict[str, Any]]) -> list[str]:
     tags = unique_filter_values([tag for record in records for tag in record.get("tags", record.get("areas", []))])
     venues = unique_filter_values([str(record.get("venue", "")) for record in records if normalize_whitespace(str(record.get("venue", "")))])
     tag_buttons = " ".join(render_filter_chip("tags", tag) for tag in tags)
-    venue_buttons = " ".join(render_filter_chip("venues", venue) for venue in venues)
+    venue_options = "".join(
+        f'<option value="{escape(normalize_filter_value(venue))}">{escape(venue)}</option>'
+        for venue in sorted(venues, key=str.casefold)
+    )
     return [
         '<div class="pub-filters" data-selected-tag="" data-selected-venue="">',
-        '  <div class="pub-filter-group" data-filter-group="tags">',
-        '    <span class="pub-filter-label">Tags</span>',
+        '  <div class="pub-filter-group" data-filter-group="tags" role="group" aria-label="Topics and distinctions">',
         f'    <div class="pub-filter-options">{tag_buttons}</div>',
         "  </div>",
-        '  <div class="pub-filter-group" data-filter-group="venues">',
-        '    <span class="pub-filter-label">Venues</span>',
-        f'    <div class="pub-filter-options">{venue_buttons}</div>',
-        "  </div>",
-        '  <button type="button" class="pub-filter-clear">Clear filters</button>',
+        '  <div class="pub-filter-tools">',
+        '    <select class="pub-venue-select" data-filter-group="venues" aria-label="Filter by venue">',
+        f'      <option value="">All venues ({len(venues)})</option>{venue_options}',
+        '    </select>',
+        '    <button type="button" class="pub-filter-clear">Clear filters</button>',
+        f'    <output class="pub-count" aria-live="polite">{len(records)} papers</output>',
+        '  </div>',
         "</div>",
         "",
     ]
@@ -619,14 +623,15 @@ def render_publications_page(records: list[dict[str, Any]], heading: str, output
         parts.extend([
             '<div class="selected-publications-intro">',
             "<p>This page highlights award-winning papers and recent work from leading conferences and journals.</p>",
+            '<details><summary>How papers are selected</summary>',
             "<p>For papers from 2025 onward, recent selections are limited to main-track work in AAAI, ACM Multimedia, ACL, COLM, CVPR, EMNLP, ICDE, ICLR, ICML, IEEE TKDE, KDD, NeurIPS, SIGMOD, Science China Information Sciences, and VLDB. Award-winning papers remain included as a separate distinction.</p>",
-            "<p>Use the tags to browse by research area, venue, or distinction.</p>",
+            "</details>",
             "</div>",
             "",
         ])
     parts.extend(render_filter_controls(records))
     parts.extend([
-        "<ul>",
+        '<ul class="pub-list">',
         "",
     ])
     current_year: int | None = None

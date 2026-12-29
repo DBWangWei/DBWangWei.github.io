@@ -1,0 +1,174 @@
+# Each pair is a question followed by two BibTeX keys. Use the pair name in
+# a Markdown paper-pairs marker. Titles, venues, years and links come from the cache.
+pairs:
+  assessment:
+    question: How should AI judge an answer?
+    papers: [wang2027cope, fervvac:aaai27-HiddenConfidence]
+  design:
+    question: Can AI meet a design brief?
+    papers: [xu2027coffee, he2027beyond]
+  search-at-scale:
+    question: How can search keep up as data grows?
+    papers: [fervvac:vldb27-HRNN, fervvac:sigmod27-ReverseNeighborMerge]
+  filtered-search:
+    question: What changes when a search has filters?
+    papers: [fervvac:kdd26-E2E, fervvac:vldb26-IndexSelectionAKNN]
+  vector-indexes:
+    question: How much detail does a search index need?
+    papers: [fervvac:kdd21-simqp, fervvac:vldb26-QuantProjAKNN]
+  matching:
+    question: Which records belong together?
+    papers: [fervvac:emnlp25findings-FewshotER, fervvac:TKDE25-BipartiteGraphClustering]
+  instructions:
+    question: Did the agent understand the request?
+    papers: [fervvac:icml26-UAClarification, fervvac:emnlp26-DocFollow]
+  repair:
+    question: What can an agent learn from a failed attempt?
+    papers: [he2027beyond, fervvac:emnlp26-RESKILL]
+  feedback:
+    question: Can a model change just one part of an answer?
+    papers: [fervvac:iclr25-BMC, fervvac:emnlp26findings-CounterfactualSD]
+  simulation:
+    question: How can a simulation keep fine details?
+    papers: [fervvac:cvpr26-PhysicsFluidSR, fervvac:kdd26-M2NO]
+  geometry:
+    question: How can a model represent an irregular shape?
+    papers: [fervvac:kdd25-MultiGraphNO, fervvac:icml26-GaussianParticlePDE]
+  architecture:
+    question: How should we design a neural operator?
+    papers: [fervvac:neurips26-ReformulatingNO, fervvac:neurips26-AlternationDepth]
+  calibration:
+    question: What can measurements tell us about a device?
+    papers: [fervvac:MSSP25-InverseProblem, fervvac:SCIS26-TCADCalibration]
+  similar-pairs:
+    question: Which pairs are worth comparing?
+    papers: [fervvac:www08-SimJoin, fervvac:icde09-TopKSimJoin]
+  bit-strings:
+    question: Which bits can rule out a match?
+    papers: [fervvac:ssdbm13-HmSearch, fervvac:icde18-HammingGPH]
+  relational:
+    question: What if the words appear in different tables?
+    papers: [fervvac:sigmod07-SPARK, fervvac:tkde11-SPARK2]
+  xml:
+    question: Which part of an XML document did the user mean?
+    papers: [fervvac:edbt10-TypeSuggestionXML, fervvac:icde11-XClean]
+  movement:
+    question: When does a moving object change the answer?
+    papers: [fervvac:icde10-SafeZone, fervvac:vldbj12-MovingObjectsJoin]
+  location:
+    question: Which local alerts match a stream of messages?
+    papers: [fervvac:pvldb14-SKEst, fervvac:icde15-APTree]
+
+# Short names and plain-language summaries. Double asterisks mark key results.
+papers:
+  wang2027cope:
+    - CoPE
+    - A model learns to write better answers and better criteria for grading them.
+  fervvac:aaai27-HiddenConfidence:
+    - Hidden Confidence
+    - After a **5%** human audit, the method accepted **40.7%** of the remaining AI grades automatically, on average.
+  xu2027coffee:
+    - Grab a Coffee
+    - COFFEE steers an unfinished sequence toward a goal while the model is generating it.
+  he2027beyond:
+    - Training Beyond Reach
+    - After one round of repair practice, an agent solved **77 of 180** circuit design tasks, up from zero.
+  fervvac:vldb27-HRNN:
+    - HRNN
+    - HRNN uses a graph to find items that would rank a new entry among their closest matches.
+  fervvac:sigmod27-ReverseNeighborMerge:
+    - Reverse Neighbor Sliding
+    - In tests on **100 million** vectors, the method merged up to 50 search indexes by reusing existing links.
+  fervvac:kdd26-E2E:
+    - E2E
+    - A search can stop early when the distances and labels of the first matches suggest that little remains to find.
+  fervvac:vldb26-IndexSelectionAKNN:
+    - Elastic Index Selection
+    - An index for shoes can also serve searches for waterproof shoes. How often does a separate index justify its cost?
+  fervvac:kdd21-simqp:
+    - High-dimensional search
+    - A tutorial compares exact and approximate search for recommendations, image retrieval and duplicate detection.
+  fervvac:vldb26-QuantProjAKNN:
+    - Quantization Meets Projection
+    - The index keeps the most informative dimensions at higher precision and summarizes the rest with statistics.
+  fervvac:emnlp25findings-FewshotER:
+    - PUER
+    - With as few as **50** confirmed matches, PUER learns to identify other records that describe the same entity.
+  fervvac:TKDE25-BipartiteGraphClustering:
+    - Bipartite graph clustering
+    - Patterns of four links reveal groups in a network with two kinds of nodes, such as shoppers and products.
+  fervvac:icml26-UAClarification:
+    - Uncertainty-Aware Clarification
+    - An agent learns to ask the question that would reveal the most about what a user wants before using a tool.
+  fervvac:emnlp26-DocFollow:
+    - DocFollow
+    - In **2,436** tasks, models struggled with instructions about specific people or objects in long documents.
+  fervvac:emnlp26-RESKILL:
+    - RESKILL
+    - The agent traces several mistakes to a shared cause, edits the relevant skill and tests the change.
+  fervvac:iclr25-BMC:
+    - Learning from preferences
+    - Comparing two versions of a reply helps a model identify which words made people prefer one over the other.
+  fervvac:emnlp26findings-CounterfactualSD:
+    - Counterfactual Self-Distillation
+    - To remove a fact while preserving related knowledge, the model rehearses how it would answer about a different entity.
+  fervvac:cvpr26-PhysicsFluidSR:
+    - Physics-Consistent Diffusion
+    - A model reconstructs small vortices from coarse flow data and corrects physically implausible motion at each step.
+  fervvac:kdd26-M2NO:
+    - M2NO
+    - Coarse grids handle slowly varying errors while fine grids preserve rapid changes in the simulated field.
+  fervvac:kdd25-MultiGraphNO:
+    - Harnessing Scale and Physics
+    - Several graphs describe a domain at different scales, helping a model solve equations on irregular shapes.
+  fervvac:icml26-GaussianParticlePDE:
+    - From Basis to Basis
+    - The positions, shapes and weights of Gaussian particles let scientists inspect how a model represents a changing field.
+  fervvac:neurips26-ReformulatingNO:
+    - Operators in d+1 dimensions
+    - An extra dimension lets a model track how a physical field and its internal representation evolve together.
+  fervvac:neurips26-AlternationDepth:
+    - The Alternation Depth Principle
+    - Counting how often the computation switches between local and spatial operations guides the choice of network depth.
+  fervvac:MSSP25-InverseProblem:
+    - Structural dynamics
+    - The vibrations of a turbine blade help estimate where a crack is and how far it extends.
+  fervvac:SCIS26-TCADCalibration:
+    - Automatic TCAD calibration
+    - Bayesian optimization tunes the parameters of a simulator for silicon carbide power transistors.
+  fervvac:www08-SimJoin:
+    - Near-duplicate detection
+    - The positions of shared words can reveal that two pages will never meet a similarity threshold, even before a full comparison.
+  fervvac:icde09-TopKSimJoin:
+    - Top-k set similarity joins
+    - When the goal is the ten closest pairs, the tenth-best score so far rules out pairs that cannot catch up.
+  fervvac:ssdbm13-HmSearch:
+    - HmSearch
+    - A search for strings that differ in only a few positions can reject more candidates by changing the order of the bits.
+  fervvac:icde18-HammingGPH:
+    - GPH
+    - Some bits hardly ever change. Different block sizes and error limits allow the search to exploit that imbalance.
+  fervvac:sigmod07-SPARK:
+    - SPARK
+    - The search engine scores related rows across tables as a single document, then retrieves the highest-ranked answers.
+  fervvac:tkde11-SPARK2:
+    - SPARK2
+    - A comparison of ranking strategies on two database systems measures both search speed and the quality of the results.
+  fervvac:edbt10-TypeSuggestionXML:
+    - Result type suggestions
+    - Word frequencies and the structure of a document help predict whether a query seeks a particular section or an entire record.
+  fervvac:icde11-XClean:
+    - XClean
+    - The spelling corrector checks the document structure so the corrections it suggests can actually return results.
+  fervvac:icde10-SafeZone:
+    - Multi-Guarded Safe Zone
+    - A few nearby objects mark out an area where moving the center of a search leaves its results unchanged.
+  fervvac:vldbj12-MovingObjectsJoin:
+    - Moving object joins
+    - A cost model balances how far ahead to predict overlaps between moving regions against how often to recalculate them.
+  fervvac:pvldb14-SKEst:
+    - Local correlations
+    - Knowing which words occur together in a neighborhood helps predict how many incoming messages will match a query.
+  fervvac:icde15-APTree:
+    - AP-Tree
+    - To route a new message to the right subscribers, each branch of the index can split alerts by location or keyword.

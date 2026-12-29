@@ -58,6 +58,9 @@ markdown_extensions:
   - pymdownx.blocks.html
   - pymdownx.blocks.admonition  
 
+hooks:
+  - tools/publications/highlights.py
+
 plugins:
   - glightbox
   - tags

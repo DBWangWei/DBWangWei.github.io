@@ -82,43 +82,13 @@
 
 <section class="home-latest" aria-labelledby="home-latest-title">
   <div class="home-section-heading home-section-heading--split">
-    <div>
-      <p class="home-kicker">LATEST ACCEPTED PAPERS</p>
-      <h2 id="home-latest-title">New work, now in the open.</h2>
-    </div>
-    <a class="home-text-link" href="intro/publications_selected/">See all selected publications →</a>
+    <h2 id="home-latest-title">Latest accepted papers <span>2027</span></h2>
+    <a class="home-text-link" href="intro/publications_selected/">All selected publications →</a>
   </div>
-  <div class="home-paper-grid">
-    <a class="home-paper-card" href="https://openreview.net/forum?id=M752QnEbXC">
-      <span class="home-paper-card__venue">ICLR · 2027</span>
-      <h3>CoPE</h3>
-      <p>Co-Evolving Policy and Experience via Context Distillation for Open-Ended Generation.</p>
-      <span>OpenReview ↗</span>
-    </a>
-    <a class="home-paper-card" href="https://openreview.net/forum?id=wG5BACjg5I">
-      <span class="home-paper-card__venue">ICLR · 2027</span>
-      <h3>Grab a Coffee</h3>
-      <p>Future-Aware Guidance for Discrete Diffusion with Compiled Objectives.</p>
-      <span>OpenReview ↗</span>
-    </a>
-    <a class="home-paper-card" href="https://openreview.net/forum?id=m9BaD4FirT">
-      <span class="home-paper-card__venue">ICLR · 2027</span>
-      <h3>Training Beyond Reach</h3>
-      <p>Recursive Self-Improvement with Verifiable Circuit Tasks.</p>
-      <span>OpenReview ↗</span>
-    </a>
-    <a class="home-paper-card" href="https://openreview.net/forum?id=imHe7TNqcy">
-      <span class="home-paper-card__venue">AAAI · 2027</span>
-      <h3>Hidden Confidence</h3>
-      <p>Certified LLM Judgment via Adaptive Representation Search.</p>
-      <span>OpenReview ↗</span>
-    </a>
-    <a class="home-paper-card" href="intro/publications_selected/">
-      <span class="home-paper-card__venue">VLDB · 2027</span>
-      <h3>HRNN</h3>
-      <p>A hybrid graph index for efficient reverse k-nearest neighbor search on high-dimensional vectors.</p>
-      <span>See the publication list →</span>
-    </a>
+  <div class="study-layout">
+    <div class="study-grid study-trio home-paper-grid">
+<!-- paper-pairs: assessment design search-at-scale -->
+    </div>
   </div>
 </section>
 
