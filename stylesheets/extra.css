@@ -72,10 +72,37 @@
 .home-route-card__index, .home-track__number { color: var(--home-blue); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.13em; }
 .home-route-card h3, .home-track h3, .home-paper-card h3 { font-size: 1.22rem; letter-spacing: -0.02em; margin: 2.5rem 0 0.65rem; }
 .home-route-card p, .home-track p, .home-paper-card p { color: var(--home-muted); font-size: 0.92rem; line-height: 1.55; }
-.home-route-card__link, .home-track a, .home-paper-card > span:last-child, .home-text-link { color: var(--home-blue); font-size: 0.84rem; font-weight: 800; text-decoration: none; }
-.home-route-card__links { display: flex; flex-wrap: wrap; gap: 0.55rem 0.9rem; margin-top: 1.1rem; }
+.home-track a, .home-paper-card > span:last-child, .home-text-link { color: var(--home-blue); font-size: 0.84rem; font-weight: 800; text-decoration: none; }
+.home-route-card__links { display: flex; flex-direction: column; gap: 0.22rem; align-items: flex-start; margin-top: auto; padding-top: .65rem; border-top: 1px solid var(--home-line); }
 .home-route-card__links a { color: var(--home-blue); font-size: 0.84rem; font-weight: 800; text-decoration: none; }
 .home-route-card__links a:hover, .home-route-card__links a:focus-visible { text-decoration: underline; }
+/* Give the heading the full card as a hit area, except for the resource links. */
+.homepage-v2 .home-route-card { position: relative; isolation: isolate; display: flex; flex-direction: column; min-height: 0; padding: 1rem; }
+.homepage-v2 .home-route-card h3 { font-size: 1.03rem; font-weight: 700; line-height: 1.24; margin: 1rem 0 0.6rem; }
+.homepage-v2 .home-route-card p { font-size: 0.85rem; line-height: 1.42; margin: 0 0 1rem; }
+.home-route-card__index::after { content: "→"; float: right; font-size: 1rem; font-weight: 500; letter-spacing: 0; line-height: 1; }
+@media (min-width: 761px) { .home-route-card__links { min-height: 5.3rem; } }
+.home-route { container-type: inline-size; }
+@container (min-width: 830px) {
+  .homepage-v2 .home-route-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@container (min-width: 830px) and (max-width: 900px) {
+  .homepage-v2 .home-route-card { padding-inline: .8rem; }
+  .homepage-v2 .home-route-card h3 { font-size: .98rem; }
+}
+@container (max-width: 829px) {
+  .homepage-v2 .home-route-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .homepage-v2 .home-route-card__links { min-height: 0; flex-direction: row; flex-wrap: wrap; gap: .2rem .75rem; }
+}
+@container (max-width: 530px) {
+  .homepage-v2 .home-route-grid { grid-template-columns: 1fr; }
+}
+
+.home-route-card h3 a { color: var(--home-ink); }
+.home-route-card:hover h3 a { color: var(--home-blue); }
+.home-route-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.home-route-card h3 a:focus-visible::after { outline: 2px solid var(--home-blue); outline-offset: 3px; }
+.home-route-card .home-route-card__links a { position: relative; z-index: 1; }
 .home-track { border-top: 4px solid var(--home-blue); min-height: 255px; }
 .home-track--orange { border-top-color: var(--home-orange); }
 .home-track--green { border-top-color: var(--home-green); }
