@@ -76,6 +76,11 @@
 .home-route-card__links { display: flex; flex-wrap: wrap; gap: 0.55rem 0.9rem; margin-top: 1.1rem; }
 .home-route-card__links a { color: var(--home-blue); font-size: 0.84rem; font-weight: 800; text-decoration: none; }
 .home-route-card__links a:hover, .home-route-card__links a:focus-visible { text-decoration: underline; }
+/* Stretch the heading link across the card while keeping both resources independently clickable. */
+.home-route-card--teaching { position: relative; isolation: isolate; }
+.home-route-card--teaching h3 a::after { content: ""; position: absolute; inset: 0; }
+.home-route-card--teaching h3 a:focus-visible::after { outline: 2px solid var(--home-blue); outline-offset: 3px; }
+.home-route-card--teaching .home-route-card__links a { position: relative; z-index: 1; }
 .home-track { border-top: 4px solid var(--home-blue); min-height: 255px; }
 .home-track--orange { border-top-color: var(--home-orange); }
 .home-track--green { border-top-color: var(--home-green); }

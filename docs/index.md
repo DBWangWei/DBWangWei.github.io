@@ -46,14 +46,13 @@
       <p>Filter selected publications by topic, venue, and research thread.</p>
       <span class="home-route-card__link">Selected publications →</span>
     </a>
-    <div class="home-route-card">
+    <div class="home-route-card home-route-card--teaching">
       <span class="home-route-card__index">03</span>
-      <h3>Teaching related</h3>
-      <p>Find course records, teaching pathways, an AI-and-education talk, and a paper on cross-level learning.</p>
+      <h3><a href="teaching/">Explore my teaching</a></h3>
+      <p>Browse courses and study plans. See how students use AI to prepare for closed-book tests.</p>
       <div class="home-route-card__links">
-        <a href="teaching/">Teaching page →</a>
-        <a href="teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf">CLEAR slides →</a>
-        <a href="intro/publications/#pub-fervvac-ccec26-crossleveltraining">Guoming Tang paper →</a>
+        <a href="teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf" aria-label="CUHK(SZ) slides from the CLEAR talk (PDF)">CUHK(SZ) slides&nbsp;↗</a>
+        <a href="research/AI4Edu/" aria-label="AI for Education research">AI for Education&nbsp;→</a>
       </div>
     </div>
     <a class="home-route-card" href="research/vacancy/">
