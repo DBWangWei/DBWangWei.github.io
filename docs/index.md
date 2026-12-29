@@ -34,33 +34,43 @@
     <h2 id="home-route-title">Choose the route that matches what you need.</h2>
   </div>
   <div class="home-route-grid">
-    <a class="home-route-card" href="research/">
+    <div class="home-route-card">
       <span class="home-route-card__index">01</span>
-      <h3>Understand the research</h3>
-      <p>Get an overview of the four research areas, the questions they address, and representative results.</p>
-      <span class="home-route-card__link">Research overview →</span>
-    </a>
-    <a class="home-route-card" href="intro/publications_selected/">
+      <h3><a href="research/">Research areas</a></h3>
+      <p>Explore my work on search, machine learning and scientific discovery.</p>
+      <div class="home-route-card__links">
+        <a href="research/DB/">DB + AI&nbsp;→</a>
+        <a href="research/LLM/">LLMs and agents&nbsp;→</a>
+        <a href="research/AI4S/">AI for Science&nbsp;→</a>
+      </div>
+    </div>
+    <div class="home-route-card">
       <span class="home-route-card__index">02</span>
-      <h3>Find the papers</h3>
-      <p>Filter selected publications by topic, venue, and research thread.</p>
-      <span class="home-route-card__link">Selected publications →</span>
-    </a>
-    <div class="home-route-card home-route-card--teaching">
+      <h3><a href="intro/publications_selected/">Selected papers</a></h3>
+      <p>Browse recent results and award-winning papers by topic or venue.</p>
+      <div class="home-route-card__links">
+        <a href="intro/publications/">All publications&nbsp;→</a>
+        <a href="data-publications/merged.bib" download="wei-wang-publications.bib">Download BibTeX&nbsp;↓</a>
+      </div>
+    </div>
+    <div class="home-route-card">
       <span class="home-route-card__index">03</span>
-      <h3><a href="teaching/">Explore my teaching</a></h3>
-      <p>Browse courses and study plans. See how students use AI to prepare for closed-book tests.</p>
+      <h3><a href="teaching/">Teaching &amp; learning</a></h3>
+      <p>Plan a path through my courses in data science and AI.</p>
       <div class="home-route-card__links">
         <a href="teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf" aria-label="CUHK(SZ) slides from the CLEAR talk (PDF)">CUHK(SZ) slides&nbsp;↗</a>
         <a href="research/AI4Edu/" aria-label="AI for Education research">AI for Education&nbsp;→</a>
       </div>
     </div>
-    <a class="home-route-card" href="research/vacancy/">
+    <div class="home-route-card">
       <span class="home-route-card__index">04</span>
-      <h3>Work with the group</h3>
-      <p>Learn about current openings for PhD, MPhil, RA, and visiting students.</p>
-      <span class="home-route-card__link">Prospective students →</span>
-    </a>
+      <h3><a href="research/vacancy/">Join the group</a></h3>
+      <p>Explore graduate study, research positions and visiting opportunities.</p>
+      <div class="home-route-card__links">
+        <a href="research/vacancy/#requirements">PhD requirements&nbsp;→</a>
+        <a href="research/vacancy/#_7" aria-label="Postdoctoral, visiting and research assistant positions in Chinese">Other roles (中文)&nbsp;→</a>
+      </div>
+    </div>
   </div>
 </section>
 
