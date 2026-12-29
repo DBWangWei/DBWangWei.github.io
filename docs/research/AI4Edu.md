@@ -6,18 +6,45 @@ tags:
 
 # AI for Education
 
-## Area in one sentence
+When students use AI to practice, what should they be able to do without it? I study how course design, feedback and assessment can help students develop independent judgment.
 
-This is an emerging strand of my work on how AI changes learning environments, course design, and the relationship between instructors, students, and systems. The goal is to build learning experiences that use AI’s strengths while preserving the human work that makes learning durable.
+<nav class="guide-links" aria-label="Explore the bilingual research guide">
+<strong>Research guide · <span lang="zh">研究导读</span></strong>
+<a href="../../intro/topics/?topic=education" target="_self">AI for Education →</a>
+</nav>
 
 ## TDAA and Education 2.0
 
-**Test-Driven, AI-Assisted learning (TDAA)** is one concrete proposal for Education 2.0. In the TDAA redesign of DSAA3071, lectures are replaced by self-directed, AI-assisted learning, while frequent independently completed closed-book tests act as a high-frequency quality gate. Learning sheets, aligned practice, and an instructor-side materials harness make the model operational while keeping human oversight in the loop.
+In Test-Driven, AI-Assisted learning (TDAA), students work through learning sheets with AI support. Teachers set the goals, design practice exercises and review the assessments. Weekly closed-book tests let students check what they can do independently.
 
-- [Read the TDAA paper](https://arxiv.org/html/2606.23315v1), *Test-Driven, AI-Assisted Learning: Replacing Lectures with Weekly Closed-Book Tests*.
-- [Read the related Ming Pao article](https://mp.weixin.qq.com/s/yucG35AmzP8aBTq6LVi5Dg), which discusses AI-assisted learning and the changing role of the university teacher.
-- [View the CUHK(SZ) CLEAR slides](../teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf), *When AI Can Do the Work: Rethinking Undergraduate Learning*.
-- **Public AI platform:** coming soon. A public-facing platform will be linked here when it is ready for use.
+<div class="study-layout">
+<div class="study-grid">
+<section class="study-card">
+<h3>What happens in the classroom?</h3>
+<a class="study-link" href="https://arxiv.org/html/2606.23315v1">
+<span class="study-line"><strong>TDAA in DSAA3071</strong><span class="study-meta">Preprint · 2026 ↗</span></span>
+<span class="study-summary">A 13-week course replaced lectures with AI-assisted study. Weekly tests and responses from 18 students document the trial. There was no control group.</span>
+</a>
+<a class="study-link" href="../../intro/publications/#pub-fervvac-ccec26-crossleveltraining">
+<span class="study-line"><strong>Learning across levels</strong><span class="study-meta">CCEC · 2026 →</span></span>
+<span class="study-summary">A cloud computing course brings undergraduate and doctoral students together to study large-scale data systems.</span>
+</a>
+</section>
+<section class="study-card">
+<h3>What changes for the instructor?</h3>
+<a class="study-link" href="../../teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.html" target="_self">
+<span class="study-line"><strong>CUHK(SZ) CLEAR talk</strong><span class="study-meta">Interactive HTML ↗</span></span>
+<span class="study-summary">When AI Can Do the Work: Rethinking Undergraduate Learning. Explore the classroom examples, video and speaker notes.</span>
+</a>
+<a class="study-link" href="../../teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf">
+<span class="study-line"><strong>CUHK(SZ) slides</strong><span class="study-meta">PDF ↗</span></span>
+<span class="study-summary">Read the same talk as a printable slide deck, including the weekly study and testing schedule.</span>
+</a>
+</section>
+</div>
+</div>
+
+[Read the Ming Pao article on the changing role of the university teacher ↗](https://mp.weixin.qq.com/s/yucG35AmzP8aBTq6LVi5Dg)
 
 <figure class="edu-press-figure">
   <img src="../fig/TDAA_Mingbao.jpg" alt="Newspaper feature about AI-assisted learning and the changing university classroom" loading="lazy">
@@ -46,22 +73,8 @@ A useful learning environment needs to infer enough about a student’s current 
 
 Education should also develop higher-order capabilities, agency, communication, judgment, and the ability to work with other people. AI can help students rehearse and receive feedback on these capabilities, but it can also encourage passive delegation. We therefore need learning designs that make students explain their choices, negotiate meaning, communicate across audiences, take responsibility for decisions, and use AI as a partner in thinking rather than a substitute for thinking.
 
-## Questions
+## Current work
 
-- What should an AI-supported learning environment make easier for students and instructors?
-- How can course activities preserve human judgment while using AI for feedback, practice, and exploration?
-- Which educational results can be evaluated with evidence from real courses rather than demonstrations alone?
+I am exploring how instructors can design AI-assisted practice, assess independent work and make students’ revisions visible. A public AI platform is planned.
 
-## Current draft directions
-
-- **Learning environments.** Design tools and activities that make interaction, feedback, and revision visible.
-- **AI-supported teaching.** Explore how instructors can use AI while keeping learning goals, assessment, and student agency explicit.
-- **Data and systems education.** Connect research methods with courses that help students reason about data, algorithms, and systems.
-
-For the teaching record itself, see [all courses taught](../teaching/index.md). The teaching page remains a course list and is not a substitute for this research-area page.
-
-## Next additions
-
-- Add AI-supported learning projects and their evaluation evidence.
-- Link talks, course experiments, and reusable materials to the relevant project.
-- Separate educational research results from general teaching administration.
+[Courses and curriculum pathways](../teaching/index.md) · [Education publications](../intro/publications.md?tag=ai4edu)

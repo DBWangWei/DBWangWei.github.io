@@ -545,12 +545,15 @@ def pdf_href_for_output(pdf: str, output_page: Path) -> str:
     return root_prefix + pdf.lstrip("/")
 
 
-def render_record(record: dict[str, Any], output_page: Path) -> str:
+def render_record(record: dict[str, Any], output_page: Path, guide_anchors: set[str]) -> str:
+    record_anchor = f'pub-{normalize_filter_value(record["id"])}'
     links: list[str] = []
     if record.get("pdf"):
         links.append(f'<a class="pub-link" href="{escape(pdf_href_for_output(record["pdf"], output_page), quote=True)}">PDF</a>')
     if record.get("url"):
         links.append(f'<a class="pub-link" href="{escape(str(record["url"]), quote=True)}">Link</a>')
+    if record_anchor in guide_anchors:
+        links.append(f'<a class="pub-link" href="../topics/?paper={record_anchor}" target="_self" title="Read the bilingual paper guide">Guide</a>')
     links_html = f' <span class="pub-links">{" ".join(links)}</span>' if links else ""
     note_html = f' <div class="pub-comment">{escape(str(record["note"]))}</div>' if record.get("note") else ""
     tags_html = " ".join(
@@ -563,7 +566,6 @@ def render_record(record: dict[str, Any], output_page: Path) -> str:
         if normalize_filter_value(tag)
     )
     venue_value = normalize_filter_value(record["venue"])
-    record_anchor = f'pub-{normalize_filter_value(record["id"])}'
     return "\n".join(
         [
             "<li>",
@@ -588,18 +590,22 @@ def render_filter_controls(records: list[dict[str, Any]]) -> list[str]:
     tags = unique_filter_values([tag for record in records for tag in record.get("tags", record.get("areas", []))])
     venues = unique_filter_values([str(record.get("venue", "")) for record in records if normalize_whitespace(str(record.get("venue", "")))])
     tag_buttons = " ".join(render_filter_chip("tags", tag) for tag in tags)
-    venue_buttons = " ".join(render_filter_chip("venues", venue) for venue in venues)
+    venue_options = "".join(
+        f'<option value="{escape(normalize_filter_value(venue))}">{escape(venue)}</option>'
+        for venue in sorted(venues, key=str.casefold)
+    )
     return [
         '<div class="pub-filters" data-selected-tag="" data-selected-venue="">',
-        '  <div class="pub-filter-group" data-filter-group="tags">',
-        '    <span class="pub-filter-label">Tags</span>',
+        '  <div class="pub-filter-group" data-filter-group="tags" role="group" aria-label="Topics and distinctions">',
         f'    <div class="pub-filter-options">{tag_buttons}</div>',
         "  </div>",
-        '  <div class="pub-filter-group" data-filter-group="venues">',
-        '    <span class="pub-filter-label">Venues</span>',
-        f'    <div class="pub-filter-options">{venue_buttons}</div>',
-        "  </div>",
-        '  <button type="button" class="pub-filter-clear">Clear filters</button>',
+        '  <div class="pub-filter-tools">',
+        '    <select class="pub-venue-select" data-filter-group="venues" aria-label="Filter by venue">',
+        f'      <option value="">All venues ({len(venues)})</option>{venue_options}',
+        '    </select>',
+        '    <button type="button" class="pub-filter-clear">Clear filters</button>',
+        f'    <output class="pub-count" aria-live="polite">{len(records)} papers</output>',
+        '  </div>',
         "</div>",
         "",
     ]
@@ -619,14 +625,27 @@ def render_publications_page(records: list[dict[str, Any]], heading: str, output
         parts.extend([
             '<div class="selected-publications-intro">',
             "<p>This page highlights award-winning papers and recent work from leading conferences and journals.</p>",
+            '<details><summary>How papers are selected</summary>',
             "<p>For papers from 2025 onward, recent selections are limited to main-track work in AAAI, ACM Multimedia, ACL, COLM, CVPR, EMNLP, ICDE, ICLR, ICML, IEEE TKDE, KDD, NeurIPS, SIGMOD, Science China Information Sciences, and VLDB. Award-winning papers remain included as a separate distinction.</p>",
-            "<p>Use the tags to browse by research area, venue, or distinction.</p>",
+            "</details>",
             "</div>",
+            "",
+        ])
+    # The guide is released separately. New publications get a link only once
+    # their own anchor is present in the exported guide.
+    guide = DOCS_DIR / "intro/topics/index.html"
+    anchors = set(re.findall(r'"anchor":"(pub-[a-z0-9-]+)"', guide.read_text(encoding="utf-8"))) if guide.exists() else set()
+    if anchors:
+        parts.extend([
+            '<nav class="guide-links" aria-label="Explore the bilingual research guide">'
+            '<strong>Research guide · <span lang="zh">研究导读</span></strong>'
+            '<a href="../topics/" target="_self">Topic matrix →</a>'
+            '<a href="../topics/?view=jigsaw" target="_self">3D jigsaw →</a></nav>',
             "",
         ])
     parts.extend(render_filter_controls(records))
     parts.extend([
-        "<ul>",
+        '<ul class="pub-list">',
         "",
     ])
     current_year: int | None = None
@@ -634,6 +653,6 @@ def render_publications_page(records: list[dict[str, Any]], heading: str, output
         if record["year"] != current_year:
             current_year = record["year"]
             parts.extend([f'<h2 class="year-separator" data-publication-year="{current_year}">{current_year}</h2>', ""])
-        parts.extend([render_record(record, output_page), ""])
+        parts.extend([render_record(record, output_page, anchors), ""])
     parts.append("</ul>")
     return "\n".join(parts).rstrip() + "\n"

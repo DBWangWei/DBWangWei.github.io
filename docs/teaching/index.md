@@ -5,7 +5,40 @@ tags:
 
 # Teaching
 
-This page records courses I have taught and teaching materials I have developed. It is separate from the [AI for Education research page](../research/AI4Edu.md), which focuses on research questions, experiments, and emerging systems.
+Choose a curriculum pathway to explore prerequisites, or open a course page for materials and exercises.
+
+<div class="study-layout">
+<div class="study-grid">
+<section class="study-card" id="curriculum-pathways">
+<h2>Which courses should I take?</h2>
+<a class="study-link" href="https://dbwangwei.github.io/DSA-pathway/" target="_self">
+<span class="study-line"><strong>Data Science and Analytics</strong><span class="study-meta">DSA pathway ↗</span></span>
+<span class="study-summary">Trace the prerequisites from core data and systems courses to advanced options.</span>
+</a>
+<a class="study-link" href="https://dbwangwei.github.io/AI-pathway/" target="_self">
+<span class="study-line"><strong>Artificial Intelligence</strong><span class="study-meta">AI pathway ↗</span></span>
+<span class="study-summary">Compare course sequences that connect mathematics and computing with advanced AI topics.</span>
+</a>
+</section>
+<section class="study-card">
+<h2>Where are the course materials?</h2>
+<a class="study-link" href="../DSAA1001/">
+<span class="study-line"><strong>DSAA1001 · Module 2</strong><span class="study-meta">Spring 2025 →</span></span>
+<span class="study-summary">Introduction to Data Science and Analytics</span>
+</a>
+<a class="study-link" href="../DSAA2043/">
+<span class="study-line"><strong>DSAA2043 · L01</strong><span class="study-meta">Spring 2025 →</span></span>
+<span class="study-summary">Design and Analysis of Algorithms</span>
+</a>
+</section>
+</div>
+</div>
+
+## Teaching and AI { #teaching-related-materials }
+
+- *When AI Can Do the Work: Rethinking Undergraduate Learning* — CUHK(SZ) CLEAR talk · [PDF slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf) · [Interactive HTML slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.html){ target="_self" }
+- [AI for Education research](../research/AI4Edu.md) · [Weekly closed-book tests in DSAA3071](https://arxiv.org/html/2606.23315v1)
+- [本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例](../intro/publications.md#pub-fervvac-ccec26-crossleveltraining) — the CCEC 2026 publication with Guoming Tang.
 
 ## Current and recent HKUST(GZ) courses
 
@@ -19,32 +52,6 @@ This page records courses I have taught and teaching materials I have developed.
 - **DSAA5012**: Advanced Database Management for Data Science
 - **DSAA6000A**: Topics in Similarity Query Processing
 - **DSAA6000F**: Topics in Advanced Databases
-
-## Curriculum pathways
-
-These two interactive pages are intended to help students turn a course catalogue into a plan. They make prerequisite structure visible, support exploration of possible course sequences, and help students see how foundational courses connect to more advanced work.
-
-<div class="teaching-pathway-grid">
-
-<div class="teaching-pathway-card">
-<h3><a href="https://dbwangwei.github.io/DSA-pathway/">DSA pathway</a></h3>
-<p>Explore a possible Data Science and Analytics route, trace prerequisite relationships, and sketch a progression from core foundations to higher-level data and systems courses.</p>
-<p><a href="https://dbwangwei.github.io/DSA-pathway/">Open the DSA pathway →</a></p>
-</div>
-
-<div class="teaching-pathway-card">
-<h3><a href="https://dbwangwei.github.io/AI-pathway/">AI pathway</a></h3>
-<p>Explore a possible Artificial Intelligence route, connect mathematical and computational foundations to advanced AI topics, and compare choices while planning a coherent study sequence.</p>
-<p><a href="https://dbwangwei.github.io/AI-pathway/">Open the AI pathway →</a></p>
-</div>
-
-</div>
-
-## Teaching-related materials
-
-- [**CUHK(SZ)26-CLEAR-Edu-2.0.pdf**](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf) — slides for the CLEAR talk *When AI Can Do the Work: Rethinking Undergraduate Learning*.
-- [**CUHK(SZ)26-CLEAR-Edu-2.0.pptx**](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pptx) — PowerPoint version of the same CLEAR slides, for playback.
-- [**本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例**](../intro/publications.md#pub-fervvac-ccec26-crossleveltraining) — the CCEC 2026 publication with Guoming Tang.
 
 ## Course leadership at UNSW
 

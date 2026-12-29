@@ -142,7 +142,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -158,7 +158,7 @@
         "VLDB"
       ],
       "title": "HRNN: A Hybrid Graph Index for Efficient Reverse k-Nearest Neighbor Search on High-Dimensional Vectors",
-      "url": null,
+      "url": "https://arxiv.org/abs/2606.03225",
       "venue": "VLDB",
       "year": 2027
     },
@@ -186,7 +186,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -201,7 +201,7 @@
         "Graph"
       ],
       "title": "Reverse Neighbor Sliding and Order Selection for Efficient Multi-Proximity Graph Merging",
-      "url": null,
+      "url": "https://doi.org/10.1145/3856366",
       "venue": "SIGMOD",
       "year": 2027
     },
@@ -359,7 +359,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -373,7 +373,7 @@
         "XAI"
       ],
       "title": "Automatic TCAD Calibration Based on Bayesian Optimization for SiC MOSFET",
-      "url": null,
+      "url": "https://doi.org/10.1007/s11432-025-4974-4",
       "venue": "Science China Information Sciences",
       "year": 2026
     },
@@ -440,7 +440,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -454,7 +454,7 @@
         "DL"
       ],
       "title": "Counterfactual Self-Distillation: A Distribution-Shaping Framework for Entity-Fact Unlearning in Large Language Models",
-      "url": null,
+      "url": "https://aclanthology.org/2026.findings-emnlp.1522/",
       "venue": "EMNLP Findings",
       "year": 2026
     },
@@ -562,7 +562,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -575,7 +575,7 @@
         "LLM"
       ],
       "title": "DocFollow: A Hierarchical Fine-Grained Constraints Following Benchmark in Long Contexts for LLMs",
-      "url": null,
+      "url": "https://aclanthology.org/2026.emnlp-main.261/",
       "venue": "EMNLP",
       "year": 2026
     },
@@ -602,7 +602,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -617,7 +617,7 @@
         "DB"
       ],
       "title": "E2E: Efficient Filtered AKNN Search via Adaptive Termination",
-      "url": null,
+      "url": "https://doi.org/10.1145/3770855.3817860",
       "venue": "KDD",
       "year": 2026
     },
@@ -644,7 +644,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -659,7 +659,7 @@
         "VLDB"
       ],
       "title": "Elastic Index Selection for Label-Hybrid AKNN Search",
-      "url": null,
+      "url": "https://doi.org/10.14778/3785297.3785304",
       "venue": "VLDB",
       "year": 2026
     },
@@ -724,7 +724,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -739,7 +739,7 @@
         "XAI"
       ],
       "title": "From Basis to Basis: Gaussian Particle Representation for Interpretable PDE Operators",
-      "url": null,
+      "url": "https://proceedings.mlr.press/v306/li26aq.html",
       "venue": "ICML",
       "year": 2026
     },
@@ -885,7 +885,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -898,7 +898,7 @@
         "AI4S"
       ],
       "title": "M2NO: An Efficient Multi-Resolution Operator Framework for Dynamic Multi-Scale PDE Solvers",
-      "url": null,
+      "url": "https://doi.org/10.1145/3770854.3780179",
       "venue": "KDD",
       "year": 2026
     },
@@ -929,7 +929,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -944,7 +944,7 @@
         "DL"
       ],
       "title": "Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction",
-      "url": null,
+      "url": "https://doi.org/10.1109/cvpr54509.2026.02852",
       "venue": "CVPR",
       "year": 2026
     },
@@ -971,7 +971,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -987,7 +987,7 @@
         "VLDB"
       ],
       "title": "Quantization Meets Projection: A Happy Marriage for Approximate k-Nearest Neighbor Search",
-      "url": null,
+      "url": "https://doi.org/10.14778/3797919.3797931",
       "venue": "VLDB",
       "year": 2026
     },
@@ -1054,7 +1054,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1069,7 +1069,7 @@
         "DL"
       ],
       "title": "Reformulating Neural Operators in d+1 Dimensions for Embedding Evolution",
-      "url": null,
+      "url": "https://arxiv.org/abs/2505.11766",
       "venue": "NeurIPS",
       "year": 2026
     },
@@ -1097,7 +1097,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1110,7 +1110,7 @@
         "LLM"
       ],
       "title": "RESKILL: Explicit Failure Attribution and Structured Repair for Interactive Language Agents",
-      "url": null,
+      "url": "https://aclanthology.org/2026.emnlp-main.2024/",
       "venue": "EMNLP",
       "year": 2026
     },
@@ -1220,7 +1220,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1234,7 +1234,7 @@
         "PDE"
       ],
       "title": "The Alternation Depth Principle for Neural Operator Design",
-      "url": null,
+      "url": "https://openreview.net/forum?id=kRVhNbueWa",
       "venue": "NeurIPS",
       "year": 2026
     },
@@ -1262,7 +1262,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1275,7 +1275,7 @@
         "LLM"
       ],
       "title": "Uncertainty-Aware Clarification in LLM Agents with Information Gain",
-      "url": null,
+      "url": "https://proceedings.mlr.press/v306/deng26l.html",
       "venue": "ICML",
       "year": 2026
     },
@@ -1306,7 +1306,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1319,7 +1319,7 @@
         "LLM"
       ],
       "title": "Bridging and Modeling Correlations in Pairwise Data for Direct Preference Optimization",
-      "url": null,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d41760ec1e2db105e63e98393648c763-Abstract-Conference.html",
       "venue": "ICLR",
       "year": 2025
     },
@@ -1556,7 +1556,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1570,7 +1570,7 @@
         "PDE"
       ],
       "title": "Harnessing Scale and Physics: A Multi-Graph Neural Operator Framework for PDEs on Arbitrary Geometries",
-      "url": null,
+      "url": "https://doi.org/10.1145/3690624.3709173",
       "venue": "KDD",
       "year": 2025
     },
@@ -1799,7 +1799,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -1812,7 +1812,7 @@
         "AI4S"
       ],
       "title": "Parameter estimation of structural dynamics with neural operators enabled surrogate modeling",
-      "url": null,
+      "url": "https://doi.org/10.1016/j.ymssp.2025.112914",
       "venue": "Mechanical Systems and Signal Processing",
       "year": 2025
     },
@@ -1836,7 +1836,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -1849,7 +1849,7 @@
         "DB"
       ],
       "title": "PUER: Boosting Few-shot Positive-Unlabeled Entity Resolution with Reinforcement Learning",
-      "url": null,
+      "url": "https://aclanthology.org/2025.findings-emnlp.1336/",
       "venue": "EMNLP Findings",
       "year": 2025
     },
@@ -1914,7 +1914,7 @@
         "areas": "manual",
         "pdf": "missing",
         "selected": "manual",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": true,
       "sort_key": [
@@ -1927,7 +1927,7 @@
         "Graph"
       ],
       "title": "Structural Clustering for Bipartite Graphs",
-      "url": null,
+      "url": "https://doi.org/10.1109/tkde.2025.3612290",
       "venue": "IEEE Transactions on Knowledge and Data Engineering",
       "year": 2025
     },
@@ -3291,7 +3291,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -3305,7 +3305,7 @@
         "DB"
       ],
       "title": "High-Dimensional Similarity Query Processing for Data Science",
-      "url": null,
+      "url": "https://doi.org/10.1145/3447548.3470811",
       "venue": "KDD",
       "year": 2021
     },
@@ -4839,7 +4839,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -4852,7 +4852,7 @@
         "DB"
       ],
       "title": "GPH: Similarity Search in Hamming Space",
-      "url": null,
+      "url": "https://doi.org/10.1109/icde.2018.00013",
       "venue": "ICDE",
       "year": 2018
     },
@@ -5409,7 +5409,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -5422,7 +5422,7 @@
         "DB"
       ],
       "title": "AP-Tree: Efficiently Support Continuous Spatial-Keyword Queries over Stream",
-      "url": null,
+      "url": "https://doi.org/10.1109/icde.2015.7113360",
       "venue": "ICDE",
       "year": 2015
     },
@@ -5743,7 +5743,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "bib"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -5757,7 +5757,7 @@
         "VLDB"
       ],
       "title": "Selectivity Estimation on Streaming Spatio-Textual Data Using Local Correlations",
-      "url": "http://www.vldb.org/pvldb/vol8/p101-wang.pdf",
+      "url": "https://doi.org/10.14778/2735471.2735472",
       "venue": "Proceedings of the VLDB Endowment",
       "year": 2014
     },
@@ -6013,7 +6013,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -6026,7 +6026,7 @@
         "DB"
       ],
       "title": "HmSearch: An Efficient Hamming Distance Query Processing Algorithm",
-      "url": null,
+      "url": "https://doi.org/10.1145/2484838.2484842",
       "venue": "SSDBM",
       "year": 2013
     },
@@ -6364,7 +6364,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -6377,7 +6377,7 @@
         "DB"
       ],
       "title": "A Highly Optimized Algorithm for Continuous Intersection Join Queries over Moving Objects",
-      "url": null,
+      "url": "https://doi.org/10.1007/s00778-011-0259-1",
       "venue": "The VLDB Journal",
       "year": 2012
     },
@@ -6894,7 +6894,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -6907,7 +6907,7 @@
         "DB"
       ],
       "title": "SPARK2: Top-k Keyword Query in Relational Databases",
-      "url": null,
+      "url": "https://doi.org/10.1109/tkde.2011.60",
       "venue": "IEEE Transactions on Knowledge and Data Engineering",
       "year": 2011
     },
@@ -6970,7 +6970,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -6983,7 +6983,7 @@
         "DB"
       ],
       "title": "XClean: Providing Valid Spelling Suggestions for XML Keyword Queries",
-      "url": null,
+      "url": "https://doi.org/10.1109/icde.2011.5767847",
       "venue": "ICDE",
       "year": 2011
     },
@@ -7170,7 +7170,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -7183,7 +7183,7 @@
         "DB"
       ],
       "title": "Multi-Guarded Safe Zone: An Effective Technique to Monitor Moving Circular Range Queries",
-      "url": null,
+      "url": "https://doi.org/10.1109/icde.2010.5447864",
       "venue": "ICDE",
       "year": 2010
     },
@@ -7442,7 +7442,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -7455,7 +7455,7 @@
         "App"
       ],
       "title": "Suggestion of Promising Result Types for XML Keyword Search",
-      "url": null,
+      "url": "https://doi.org/10.1145/1739041.1739108",
       "venue": "EDBT",
       "year": 2010
     },
@@ -7826,7 +7826,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -7839,7 +7839,7 @@
         "DB"
       ],
       "title": "Top-k Set Similarity Joins",
-      "url": null,
+      "url": "https://doi.org/10.1109/icde.2009.111",
       "venue": "ICDE",
       "year": 2009
     },
@@ -7938,7 +7938,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -7951,7 +7951,7 @@
         "App"
       ],
       "title": "Efficient Similarity Joins for Near Duplicate Detection",
-      "url": null,
+      "url": "https://doi.org/10.1145/1367497.1367516",
       "venue": "WWW",
       "year": 2008
     },
@@ -8191,7 +8191,7 @@
         "areas": "inferred",
         "pdf": "missing",
         "selected": "default",
-        "url": "missing"
+        "url": "manual"
       },
       "selected": false,
       "sort_key": [
@@ -8204,7 +8204,7 @@
         "DB"
       ],
       "title": "SPARK: Top-$k$ Keyword Query in Relational Databases",
-      "url": null,
+      "url": "https://doi.org/10.1145/1247480.1247495",
       "venue": "SIGMOD",
       "year": 2007
     },

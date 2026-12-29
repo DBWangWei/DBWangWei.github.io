@@ -3,7 +3,8 @@
     "areas": [
       "AI4S"
     ],
-    "selected": false
+    "selected": false,
+    "url": "https://doi.org/10.1016/j.ymssp.2025.112914"
   },
   "fervvac:SCIS26-MultimodalDG": {
     "areas": [
@@ -12,13 +13,15 @@
     "selected": true
   },
   "fervvac:SCIS26-TCADCalibration": {
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1007/s11432-025-4974-4"
   },
   "fervvac:TKDE25-BipartiteGraphClustering": {
     "areas": [
       "Graph"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1109/tkde.2025.3612290"
   },
   "fervvac:TKDE26-GNNDefender": {
     "selected": true
@@ -86,7 +89,8 @@
       "PDE",
       "DL"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1109/cvpr54509.2026.02852"
   },
   "fervvac:dbkda09-SnippetClustering": {
     "selected": true
@@ -96,6 +100,9 @@
       "AdvML"
     ],
     "selected": false
+  },
+  "fervvac:edbt10-TypeSuggestionXML": {
+    "url": "https://doi.org/10.1145/1739041.1739108"
   },
   "fervvac:emnlp25-DetoxifyLLM": {
     "areas": [
@@ -107,7 +114,8 @@
     "areas": [
       "DB"
     ],
-    "selected": false
+    "selected": false,
+    "url": "https://aclanthology.org/2025.findings-emnlp.1336/"
   },
   "fervvac:emnlp25findings-InverseData4FT": {
     "areas": [
@@ -119,20 +127,23 @@
     "areas": [
       "LLM"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://aclanthology.org/2026.emnlp-main.261/"
   },
   "fervvac:emnlp26-RESKILL": {
     "areas": [
       "LLM"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://aclanthology.org/2026.emnlp-main.2024/"
   },
   "fervvac:emnlp26findings-CounterfactualSD": {
     "areas": [
       "LLM",
       "DL"
     ],
-    "selected": false
+    "selected": false,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1522/"
   },
   "fervvac:emnlp26findings-TeachAManToFish": {
     "areas": [
@@ -150,6 +161,21 @@
       "App"
     ],
     "selected": false
+  },
+  "fervvac:icde09-TopKSimJoin": {
+    "url": "https://doi.org/10.1109/icde.2009.111"
+  },
+  "fervvac:icde10-SafeZone": {
+    "url": "https://doi.org/10.1109/icde.2010.5447864"
+  },
+  "fervvac:icde11-XClean": {
+    "url": "https://doi.org/10.1109/icde.2011.5767847"
+  },
+  "fervvac:icde15-APTree": {
+    "url": "https://doi.org/10.1109/icde.2015.7113360"
+  },
+  "fervvac:icde18-HammingGPH": {
+    "url": "https://doi.org/10.1109/icde.2018.00013"
   },
   "fervvac:icde24-constrainedSPD": {
     "areas": [
@@ -175,7 +201,8 @@
     "areas": [
       "LLM"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d41760ec1e2db105e63e98393648c763-Abstract-Conference.html"
   },
   "fervvac:iclr25-DiffusionDD": {
     "areas": [
@@ -198,20 +225,26 @@
     "selected": true
   },
   "fervvac:icml26-GaussianParticlePDE": {
-    "selected": true
+    "selected": true,
+    "url": "https://proceedings.mlr.press/v306/li26aq.html"
   },
   "fervvac:icml26-UAClarification": {
-    "selected": true
+    "selected": true,
+    "url": "https://proceedings.mlr.press/v306/deng26l.html"
   },
   "fervvac:icmr21-whitebox": {
     "selected": true
+  },
+  "fervvac:kdd21-simqp": {
+    "url": "https://doi.org/10.1145/3447548.3470811"
   },
   "fervvac:kdd25-MultiGraphNO": {
     "areas": [
       "AI4S",
       "PDE"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1145/3690624.3709173"
   },
   "fervvac:kdd25-balanceSG": {
     "areas": [
@@ -226,13 +259,15 @@
       "High-Dim",
       "DB"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1145/3770855.3817860"
   },
   "fervvac:kdd26-M2NO": {
     "areas": [
       "AI4S"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1145/3770854.3780179"
   },
   "fervvac:mm25-GraphANNRouting": {
     "areas": [
@@ -252,7 +287,8 @@
       "AI4S",
       "PDE"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://openreview.net/forum?id=kRVhNbueWa"
   },
   "fervvac:neurips26-ReformulatingNO": {
     "areas": [
@@ -260,10 +296,17 @@
       "PDE",
       "DL"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://arxiv.org/abs/2505.11766"
+  },
+  "fervvac:pvldb14-SKEst": {
+    "url": "https://doi.org/10.14778/2735471.2735472"
   },
   "fervvac:sigcomm22-NAssim": {
     "selected": true
+  },
+  "fervvac:sigmod07-SPARK": {
+    "url": "https://doi.org/10.1145/1247480.1247495"
   },
   "fervvac:sigmod27-ReverseNeighborMerge": {
     "areas": [
@@ -271,7 +314,8 @@
       "DB",
       "Graph"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.1145/3856366"
   },
   "fervvac:sigspatial24-constrainedSPD": {
     "areas": [
@@ -281,15 +325,23 @@
     "note": "Best Vision Paper",
     "selected": true
   },
+  "fervvac:ssdbm13-HmSearch": {
+    "url": "https://doi.org/10.1145/2484838.2484842"
+  },
+  "fervvac:tkde11-SPARK2": {
+    "url": "https://doi.org/10.1109/tkde.2011.60"
+  },
   "fervvac:vldb26-IndexSelectionAKNN": {
     "areas": [
       "ANN",
       "High-Dim"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.14778/3785297.3785304"
   },
   "fervvac:vldb26-QuantProjAKNN": {
-    "selected": true
+    "selected": true,
+    "url": "https://doi.org/10.14778/3797919.3797931"
   },
   "fervvac:vldb27-HRNN": {
     "areas": [
@@ -297,7 +349,14 @@
       "High-Dim",
       "DB"
     ],
-    "selected": true
+    "selected": true,
+    "url": "https://arxiv.org/abs/2606.03225"
+  },
+  "fervvac:vldbj12-MovingObjectsJoin": {
+    "url": "https://doi.org/10.1007/s00778-011-0259-1"
+  },
+  "fervvac:www08-SimJoin": {
+    "url": "https://doi.org/10.1145/1367497.1367516"
   },
   "he2027beyond": {
     "areas": [

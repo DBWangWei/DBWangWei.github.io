@@ -12,7 +12,7 @@
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--home-blue);
   border: none;
   color: white;
   cursor: pointer;
@@ -91,7 +91,7 @@
 }
 
 .chat-header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--home-blue);
   color: white;
   padding: 20px;
   border-radius: 16px 16px 0 0;
@@ -181,7 +181,7 @@
 }
 
 .user-message .message-content {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--home-blue);
   color: white;
   border-bottom-right-radius: 4px;
 }
@@ -294,7 +294,7 @@
 }
 
 .chat-input:focus {
-  border-color: #667eea;
+  border-color: var(--home-blue);
 }
 
 [data-md-color-scheme="slate"] .chat-input {
@@ -304,14 +304,14 @@
 }
 
 [data-md-color-scheme="slate"] .chat-input:focus {
-  border-color: #667eea;
+  border-color: var(--home-blue);
 }
 
 .chat-send-btn {
   width: 40px;
   height: 40px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--home-blue);
   border: none;
   color: white;
   cursor: pointer;
@@ -340,7 +340,7 @@
   padding: 12px;
   margin: 8px 0;
   background: rgba(102, 126, 234, 0.05);
-  border-left: 3px solid #667eea;
+  border-left: 3px solid var(--home-blue);
   border-radius: 8px;
   transition: all 0.2s;
 }
@@ -382,7 +382,7 @@
   display: inline-block;
   padding: 2px 8px;
   font-size: 11px;
-  background: #667eea;
+  background: var(--home-blue);
   color: white;
   border-radius: 4px;
   font-weight: 500;
@@ -404,8 +404,13 @@
     border-radius: 0;
   }
 
+  .research-chat-container {
+    bottom: max(.55rem, env(safe-area-inset-bottom));
+    right: .45rem;
+  }
+
   .chat-toggle-btn {
-    bottom: 16px;
-    right: 16px;
+    width: 44px;
+    height: 44px;
   }
 }
