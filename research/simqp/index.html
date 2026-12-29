@@ -127,6 +127,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#similarity-search" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -767,6 +772,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Similarity Query Processing
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -784,6 +809,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#selected-papers-by-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected papers by question
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1693,6 +1748,27 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#selected-papers-by-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected papers by question
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1773,9 +1849,35 @@
                 
                   
 
+  <nav class="md-tags">
+    
+      
+      
+      
+        
+        
+          
+        
+      
+      
+        <span class="md-tag md-tag-icon md-tag--research">research</span>
+      
+    
+  </nav>
 
 
-  <h1>Similarity Query Processing</h1>
+
+<h1 id="similarity-search">Similarity search</h1>
+<p>A news story may appear on thousands of sites with small edits. Checking every pair among a million pages would take nearly half a trillion comparisons. A useful first step is to rule out pairs that cannot possibly qualify.</p>
+<h2 id="selected-papers-by-question">Selected papers by question</h2>
+<div class="study-layout">
+<div class="study-grid">
+<section class="study-card" id="similar-pairs"><h3>Which pairs are worth comparing?</h3><a class="study-link" href="https://doi.org/10.1145/1367497.1367516" title="Efficient Similarity Joins for Near Duplicate Detection"><span class="study-line"><strong>Near-duplicate detection</strong><span class="study-meta">WWW · 2008 ↗</span></span><span class="study-summary">The positions of shared words can reveal that two pages will never meet a similarity threshold, even before a full comparison.</span></a><a class="study-link" href="https://doi.org/10.1109/icde.2009.111" title="Top-k Set Similarity Joins"><span class="study-line"><strong>Top-k set similarity joins</strong><span class="study-meta">ICDE · 2009 ↗</span></span><span class="study-summary">When the goal is the ten closest pairs, the tenth-best score so far rules out pairs that cannot catch up.</span></a></section>
+<section class="study-card" id="bit-strings"><h3>Which bits can rule out a match?</h3><a class="study-link" href="https://doi.org/10.1145/2484838.2484842" title="HmSearch: An Efficient Hamming Distance Query Processing Algorithm"><span class="study-line"><strong>HmSearch</strong><span class="study-meta">SSDBM · 2013 ↗</span></span><span class="study-summary">A search for strings that differ in only a few positions can reject more candidates by changing the order of the bits.</span></a><a class="study-link" href="https://doi.org/10.1109/icde.2018.00013" title="GPH: Similarity Search in Hamming Space"><span class="study-line"><strong>GPH</strong><span class="study-meta">ICDE · 2018 ↗</span></span><span class="study-summary">Some bits hardly ever change. Different block sizes and error limits allow the search to exploit that imbalance.</span></a></section>
+</div>
+</div>
+
+<p><a href="../../resources/tutorials/KDD21-tutorial-simqp-high-dim/">High-dimensional search tutorial</a> · <a href="../DB/">DB + AI</a> · <a href="../../intro/publications/">All publications</a></p>
 
 
 
@@ -1783,7 +1885,8 @@
 
 
 
-
+  
+  
 
 
 

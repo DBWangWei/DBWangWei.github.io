@@ -127,6 +127,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#keyword-search" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -795,6 +800,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keyword Search
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -812,6 +837,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#selected-papers-by-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected papers by question
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1693,6 +1748,27 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#selected-papers-by-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected papers by question
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1773,9 +1849,35 @@
                 
                   
 
+  <nav class="md-tags">
+    
+      
+      
+      
+        
+        
+          
+        
+      
+      
+        <span class="md-tag md-tag-icon md-tag--research">research</span>
+      
+    
+  </nav>
 
 
-  <h1>Keyword Search</h1>
+
+<h1 id="keyword-search">Keyword search</h1>
+<p>A reader types an author’s name and a topic. In a database, the name might appear in one table and the topic in another. In an XML file, the same words might appear in different chapters. What should count as one answer?</p>
+<h2 id="selected-papers-by-question">Selected papers by question</h2>
+<div class="study-layout">
+<div class="study-grid">
+<section class="study-card" id="relational"><h3>What if the words appear in different tables?</h3><a class="study-link" href="https://doi.org/10.1145/1247480.1247495" title="SPARK: Top-$k$ Keyword Query in Relational Databases"><span class="study-line"><strong>SPARK</strong><span class="study-meta">SIGMOD · 2007 ↗</span></span><span class="study-summary">The search engine scores related rows across tables as a single document, then retrieves the highest-ranked answers.</span></a><a class="study-link" href="https://doi.org/10.1109/tkde.2011.60" title="SPARK2: Top-k Keyword Query in Relational Databases"><span class="study-line"><strong>SPARK2</strong><span class="study-meta">TKDE · 2011 ↗</span></span><span class="study-summary">A comparison of ranking strategies on two database systems measures both search speed and the quality of the results.</span></a></section>
+<section class="study-card" id="xml"><h3>Which part of an XML document did the user mean?</h3><a class="study-link" href="https://doi.org/10.1145/1739041.1739108" title="Suggestion of Promising Result Types for XML Keyword Search"><span class="study-line"><strong>Result type suggestions</strong><span class="study-meta">EDBT · 2010 ↗</span></span><span class="study-summary">Word frequencies and the structure of a document help predict whether a query seeks a particular section or an entire record.</span></a><a class="study-link" href="https://doi.org/10.1109/icde.2011.5767847" title="XClean: Providing Valid Spelling Suggestions for XML Keyword Queries"><span class="study-line"><strong>XClean</strong><span class="study-meta">ICDE · 2011 ↗</span></span><span class="study-summary">The spelling corrector checks the document structure so the corrections it suggests can actually return results.</span></a></section>
+</div>
+</div>
+
+<p><a href="../../resources/tutorials/SIGMOD09-tutorial-keywordquery-in-db/">Keyword search tutorial and slides</a> · <a href="../spatialdb/">Spatial databases</a> · <a href="../../intro/publications/">All publications</a></p>
 
 
 
@@ -1783,7 +1885,8 @@
 
 
 
-
+  
+  
 
 
 
