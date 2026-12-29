@@ -8,6 +8,11 @@ tags:
 
 I develop scientific machine-learning methods that preserve physical structure while making simulation and engineering discovery more flexible and efficient.
 
+<nav class="guide-links" aria-label="Explore the bilingual research guide">
+<strong>Research guide · <span lang="zh">研究导读</span></strong>
+<a href="../../intro/topics/?topic=ai-for-science" target="_self">AI for Science →</a>
+</nav>
+
 ## Selected papers by question { #selected-publication-trail }
 
 <div class="study-layout">

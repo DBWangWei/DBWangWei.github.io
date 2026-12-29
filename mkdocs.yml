@@ -84,6 +84,7 @@ nav:
   - Publications:
     - Selected publications: intro/publications_selected.md
     - All publications: intro/publications.md
+  - Topic guide: /intro/topics/
   - Teaching:
     - Courses taught: teaching/index.md
     - DSAA1001: DSAA1001/index.md

@@ -8,6 +8,12 @@ tags:
 
 I study language systems that can reason, follow constraints, learn from feedback, and expose enough of their uncertainty to be useful collaborators.
 
+<nav class="guide-links" aria-label="Explore the bilingual research guide">
+<strong>Research guide · <span lang="zh">研究导读</span></strong>
+<a href="../../intro/topics/?topic=llms" target="_self">Language models →</a>
+<a href="../../intro/topics/?topic=agents" target="_self">Agents →</a>
+</nav>
+
 ## Selected papers by question { #selected-publication-trail }
 
 <div class="study-layout">

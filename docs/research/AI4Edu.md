@@ -8,6 +8,11 @@ tags:
 
 When students use AI to practice, what should they be able to do without it? I study how course design, feedback and assessment can help students develop independent judgment.
 
+<nav class="guide-links" aria-label="Explore the bilingual research guide">
+<strong>Research guide · <span lang="zh">研究导读</span></strong>
+<a href="../../intro/topics/?topic=education" target="_self">AI for Education →</a>
+</nav>
+
 ## TDAA and Education 2.0
 
 In Test-Driven, AI-Assisted learning (TDAA), students work through learning sheets with AI support. Teachers set the goals, design practice exercises and review the assessments. Weekly closed-book tests let students check what they can do independently.

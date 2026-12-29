@@ -8,6 +8,13 @@ tags:
 
 I build data systems that make high-dimensional search, graph processing, entity resolution, and learned indexing more efficient and useful in practice.
 
+<nav class="guide-links" aria-label="Explore the bilingual research guide">
+<strong>Research guide · <span lang="zh">研究导读</span></strong>
+<a href="../../intro/topics/?topic=nearest-neighbors" target="_self">Nearest neighbors →</a>
+<a href="../../intro/topics/?topic=entity-resolution" target="_self">Entity resolution →</a>
+<a href="../../intro/topics/?topic=graph-databases" target="_self">Graph databases →</a>
+</nav>
+
 ## Selected papers by question { #selected-publication-trail }
 
 <div class="study-layout">

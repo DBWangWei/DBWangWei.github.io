@@ -45,6 +45,19 @@ def test_publication_highlights(tmp_path):
             assert all(str(records[key]["year"]) == year for key in ids)
     assert used == set(pairs)
 
+    guide = site / "intro/topics/index.html"
+    assert guide.read_bytes() == Path("docs/intro/topics/index.html").read_bytes()
+    anchors = re.findall(r'"anchor":"(pub-[a-z0-9-]+)"', guide.read_text(encoding="utf-8"))
+    assert anchors and len(anchors) == len(set(anchors))
+    homepage = (site / "index.html").read_text(encoding="utf-8")
+    assert 'href="intro/topics/"' in homepage and 'href="intro/topics/?view=jigsaw"' in homepage
+    for name in ("matrix.svg", "jigsaw.svg"):
+        assert (guide.parent / name).is_file()
+    assert 'href="weiw-photo.jpg"' in homepage and 'src="weiw-photo.jpg"' not in homepage
+    for width in (480, 720, 1080):
+        photo = f"assets/weiw-{width}.webp"
+        assert photo in homepage and (site / photo).stat().st_size < (site / "weiw-photo.jpg").stat().st_size
+
     for name, count in [
         ("publications", "all_count"),
         ("publications_selected", "selected_count"),
@@ -54,3 +67,8 @@ def test_publication_highlights(tmp_path):
         assert len(entries) == cache["summary"][count]
         options = re.findall(r'<option value="([^"]+)">', html)
         assert sorted(options) == sorted(set(entries))
+        ids = set(re.findall(r'id="(pub-[a-z0-9-]+)"', html))
+        links = re.findall(r'href="\.\./topics/\?paper=(pub-[a-z0-9-]+)"', html)
+        assert sorted(links) == sorted(ids.intersection(anchors))
+        if name == "publications":
+            assert set(anchors) <= ids

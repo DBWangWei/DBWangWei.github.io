@@ -8,6 +8,12 @@ tags:
 
 My work connects four areas through a common question. When a system makes a prediction, how can we tell whether the answer is good enough to act on?
 
+<nav class="guide-links" aria-label="Explore the bilingual research guide">
+<strong>Research guide · <span lang="zh">研究导读</span></strong>
+<a href="../intro/topics/" target="_self">Topic matrix →</a>
+<a href="../intro/topics/?view=jigsaw" target="_self">3D jigsaw →</a>
+</nav>
+
 <div class="study-layout">
 <div class="study-grid">
 <section class="study-card">
