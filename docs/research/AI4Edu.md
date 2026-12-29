@@ -16,7 +16,7 @@ This is an emerging strand of my work on how AI changes learning environments, c
 
 - [Read the TDAA paper](https://arxiv.org/html/2606.23315v1), *Test-Driven, AI-Assisted Learning: Replacing Lectures with Weekly Closed-Book Tests*.
 - [Read the related Ming Pao article](https://mp.weixin.qq.com/s/yucG35AmzP8aBTq6LVi5Dg), which discusses AI-assisted learning and the changing role of the university teacher.
-- [View the CUHK(SZ) CLEAR slides](../teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf), *When AI Can Do the Work: Rethinking Undergraduate Learning*.
+- *When AI Can Do the Work: Rethinking Undergraduate Learning* — CUHK(SZ) CLEAR talk · [PDF slides](../teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf) · [Interactive HTML slides](../teaching/materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.html){ target="_self" }
 - **Public AI platform:** coming soon. A public-facing platform will be linked here when it is ready for use.
 
 <figure class="edu-press-figure">
