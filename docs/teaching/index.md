@@ -36,7 +36,7 @@ Choose a curriculum pathway to explore prerequisites, or open a course page for 
 
 ## Teaching and AI { #teaching-related-materials }
 
-- *When AI Can Do the Work: Rethinking Undergraduate Learning* — CUHK(SZ) CLEAR talk · [PDF slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf) · [Interactive HTML slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.html){ target="_self" }
+- *When AI Can Do the Work: Rethinking Undergraduate Learning* — CUHK(SZ) CLEAR talk · [PDF slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pdf) · [Interactive HTML slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.html){ target="_self" } · [PowerPoint slides](materials/CUHK%28SZ%2926-CLEAR-Edu-2.0.pptx)
 - [AI for Education research](../research/AI4Edu.md) · [Weekly closed-book tests in DSAA3071](https://arxiv.org/html/2606.23315v1)
 - [本科-博士跨层次协同培养模式探究：以《云计算与大数据系统》课程为例](../intro/publications.md#pub-fervvac-ccec26-crossleveltraining) — the CCEC 2026 publication with Guoming Tang.
 

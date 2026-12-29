@@ -47,6 +47,7 @@ extra_javascript:
   - javascripts/research-chat.js
   - javascripts/computational-art.js
   - javascripts/homepage-three.js
+  - javascripts/topic-preview.js
 
 markdown_extensions:
   - attr_list
